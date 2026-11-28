@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-28T08:01:37+00:00",
+ "updated": "2026-11-28T20:18:00+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 440
+   "count": 441
   },
   "Top Class Actions": {
    "ok": true,
-   "count": 76
+   "count": 73
   }
  },
  "items": [
@@ -5378,6 +5378,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-11-03"
+  },
+  {
+   "id": "oca:student-loan-solutions-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Student Loan Solutions $645K Settlement \u2014 New York Student Loans Closed Out",
+   "url": "https://openclassactions.com/settlements/student-loan-solutions-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-02-02",
+   "deadline_text": "February 2, 2027",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "New York Student Loans Closed Out",
+   "proof_text": "Claim form required \u00b7 Collection, judgment enforcement and credit reporting on the loan end either way \u00b7 NY residents",
+   "region": "NY residents",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-11-28"
   },
   {
    "id": "oca:canada-cra-gckey-privacy-breach-settlement",
