@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-28T20:18:00+00:00",
+ "updated": "2026-11-29T07:40:36+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 441
+   "count": 443
   },
   "Top Class Actions": {
    "ok": true,
@@ -3695,6 +3695,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2000-01-01"
+  },
+  {
+   "id": "oca:wilcac-life-insurance-lapse-notice-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Wilcac Life $21M Lapse-Notice Settlement \u2014 California Life Insurance Policies",
+   "url": "https://openclassactions.com/settlements/wilcac-life-insurance-lapse-notice-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-01-06",
+   "deadline_text": "January 6, 2027",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "California Life Insurance Policies",
+   "proof_text": "Claim form required (Notice ID from the mailed postcard) \u00b7 $21M is for beneficiaries of a deceased insured only; living insureds get policy reinstatement at 90% of unpaid premiums instead of cash \u00b7 CA residents",
+   "region": "$21M is for beneficiaries of a deceased insured only; living insureds get policy reinstatement at 90% of unpaid premiums instead of cash",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-11-29"
   },
   {
    "id": "oca:ftac-ii-paysafe-stockholder-class-action-settlement",
@@ -8432,6 +8453,27 @@
    "summary": "Consumers who purchased a Joy/JM-branded My Little Steamer Go Mini or Deluxe that was subject to a recall may be eligible to benefit from a class action lawsuit settlement reached with Ingenious Designs and other defendants over alleged product safety concerns. The class includes anyone who purchased a Joy/JM-branded My Little Steamer between Jan. 1, 2002, and Dec. 31, 2020. Anyone who is a member of the Joy/JM-brand",
    "also": [],
    "first_seen": "2000-01-01"
+  },
+  {
+   "id": "oca:nvidia-crypto-mining-revenue-securities-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "NVIDIA Securities Settlement (NVDA) \u2014 Claims Not Open Yet",
+   "url": "https://openclassactions.com/settlements/securities/nvidia-crypto-mining-revenue-securities-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "Not set \u2014 claims not open",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Claims Not Open Yet",
+   "proof_text": "preliminary approval sought November 24, 2026 \u00b7 class period May 10, 2017 \u2013 November 14, 2018 \u00b7 fund amount not disclosed on the public docket",
+   "region": "",
+   "category": "securities",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-11-29"
   },
   {
    "id": "oca:nzxt-flex-pc-rental-class-action-settlement",
