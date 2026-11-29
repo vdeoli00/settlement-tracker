@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29T07:40:36+00:00",
+ "updated": "2026-11-29T20:40:51+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 443
+   "count": 445
   },
   "Top Class Actions": {
    "ok": true,
@@ -8770,6 +8770,27 @@
    "first_seen": "2000-01-01"
   },
   {
+   "id": "oca:ricky-joy-sour-crush-candy-recall",
+   "source": "OpenClassActions",
+   "title": "Ricky Joy Sour Crush Candy Recall \u2014 $3 a Bottle",
+   "url": "https://openclassactions.com/recalls/ricky-joy-sour-crush-candy-recall.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "No fixed deadline stated",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 3.0,
+   "payout_text": "$3 a Bottle",
+   "proof_text": "Photos of the bottle label and cap required; no receipt requested \u00b7 1.85 fl oz bottles sold January 2023\u2013May 2026",
+   "region": "",
+   "category": "recall",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-11-29"
+  },
+  {
    "id": "oca:roblox-child-predator-lawsuit",
    "source": "OpenClassActions",
    "title": "Roblox Video Game Child Predator Lawsuits \u2014 Was Your Child Targeted",
@@ -8873,6 +8894,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-10-20"
+  },
+  {
+   "id": "oca:so-delicious-salted-caramel-cluster-recall",
+   "source": "OpenClassActions",
+   "title": "So Delicious Salted Caramel Cluster Pint Recall \u2014 Coupon or Refund",
+   "url": "https://openclassactions.com/recalls/so-delicious-salted-caramel-cluster-recall.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "No fixed deadline stated",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Coupon or Refund",
+   "proof_text": "Documentation not stated in the FDA notice \u00b7 Pints, SKU 136603, UPC 744473476138, best-by on and before April 3, 2028",
+   "region": "",
+   "category": "recall",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-11-29"
   },
   {
    "id": "oca:social-security-class-action-lawsuit",
