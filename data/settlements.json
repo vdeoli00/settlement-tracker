@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29T20:40:51+00:00",
+ "updated": "2026-11-30T08:40:27+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 445
+   "count": 443
   },
   "Top Class Actions": {
    "ok": true,
@@ -11,79 +11,6 @@
   }
  },
  "items": [
-  {
-   "id": "oca:blank-rome-data-breach-settlement",
-   "source": "OpenClassActions",
-   "title": "Blank Rome Data Breach Settlement \u2014 Pro Rata Cash or Up to $3,000",
-   "url": "https://openclassactions.com/settlements/data-breaches/blank-rome-data-breach-settlement.php",
-   "claim_url": null,
-   "deadline": "2026-11-29",
-   "deadline_text": "November 29, 2026",
-   "opt_out": false,
-   "proof": "docs",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": 3000.0,
-   "payout_text": "Pro Rata Cash or Up to $3,000",
-   "proof_text": "Unique ID and PIN required \u00b7 Santana v. Blank Rome LLP, Broward Cnty. Fla. CACE-26-011862 \u00b7 $991,508 fund \u00b7 hearing Dec 14, 2026 \u00b7 Epiq",
-   "region": "",
-   "category": "data breaches",
-   "summary": "",
-   "also": [],
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "oca:equifax-hard-inquiry-dispute-class-action-settlement",
-   "source": "OpenClassActions",
-   "title": "Equifax $30M Hard Inquiry Dispute Settlement \u2014 Est. $100 to $400",
-   "url": "https://openclassactions.com/settlements/credit-reporting/equifax-hard-inquiry-dispute-class-action-settlement.php",
-   "claim_url": "https://www.equifaxdisputeclassaction.com/claimform.aspx",
-   "deadline": "2026-11-29",
-   "deadline_text": "November 29, 2026",
-   "opt_out": false,
-   "proof": "notice_id",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": 400.0,
-   "payout_text": "Est. $100 to $400",
-   "proof_text": "ID/code from notice required",
-   "region": "",
-   "category": "credit reporting",
-   "summary": "Equifax agreed to pay $30 million to resolve a class action lawsuit claiming it failed to properly investigate disputes of hard inquiries on the credit reports of consumers nationwide. The Equifax settlement benefits individuals in the United States and its territories who, according to Equifax\u2019s records, disputed one or more hard inquiries on their credit reports with Equifax between Oct. 4, 2016, and March 27, 2026",
-   "also": [
-    {
-     "source": "Top Class Actions",
-     "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/30m-equifax-hard-inquiry-dispute-class-action-settlement/"
-    }
-   ],
-   "first_seen": "2000-01-01"
-  },
-  {
-   "id": "oca:navy-federal-unauthorized-personal-loan-class-action-settlement",
-   "source": "OpenClassActions",
-   "title": "Navy Federal Unauthorized Personal Loan Settlement \u2014 Loan Canceled, Payments Refunded, Plus $250",
-   "url": "https://openclassactions.com/settlements/navy-federal-unauthorized-personal-loan-class-action-settlement.php",
-   "claim_url": "https://www.nfculoansettlement.com/auth/eclaimverify/OTIx",
-   "deadline": "2026-11-29",
-   "deadline_text": "November 29, 2026",
-   "opt_out": false,
-   "proof": "notice_id",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": 250.0,
-   "payout_text": "Loan Canceled, Payments Refunded, Plus $250",
-   "proof_text": "ID/code from notice required",
-   "region": "",
-   "category": "",
-   "summary": "Navy Federal Credit Union (NFCU) agreed to a class action settlement to resolve claims that it failed to prevent third parties from opening unauthorized personal loan accounts in members\u2019 names. The Navy Federal Credit Union settlement benefits NFCU members who were provided a personal loan between Jan. 1, 2023, and Jan. 31, 2025, in which the loan application was submitted using a device NFCU did not recognize, the ",
-   "also": [
-    {
-     "source": "Top Class Actions",
-     "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/navy-federal-credit-union-unauthorized-loans-class-action-settlement/"
-    }
-   ],
-   "first_seen": "2000-01-01"
-  },
   {
    "id": "oca:wayland-maricann-securities-class-action-settlement",
    "source": "OpenClassActions",
@@ -6590,6 +6517,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2000-01-01"
+  },
+  {
+   "id": "oca:chesapeake-health-care-pixel-tracking-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Chesapeake Health Care Pixel Settlement \u2014 Pro Rata Share of $200,000",
+   "url": "https://openclassactions.com/settlements/pixel-tracking/chesapeake-health-care-pixel-tracking-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-04-14",
+   "deadline_text": "April 14, 2027",
+   "opt_out": false,
+   "proof": "notice_id",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Pro Rata Share of $200,000",
+   "proof_text": "ID/code from notice required \u00b7 LoginID and PIN from the notice open the online form; paper form can be mailed without it \u00b7 equal split of what is left of a $200,000 fund, plus 1 year of CyEx Privacy Shield Pro sent automatically \u00b7 opt out or object by February 8, 2027 \u00b7 Simpluris",
+   "region": "",
+   "category": "pixel tracking",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-11-30"
   },
   {
    "id": "oca:san-bernardino-cleansweep-student-citation-refunds",
