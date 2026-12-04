@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-04T08:01:38+00:00",
+ "updated": "2026-12-04T20:58:41+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 444
+   "count": 445
   },
   "Top Class Actions": {
    "ok": true,
-   "count": 75
+   "count": 77
   }
  },
  "items": [
@@ -4728,7 +4728,7 @@
    "source": "OpenClassActions",
    "title": "Johnson Controls $5.475M Data Breach Settlement \u2014 Est. $50 or Up to $5,000",
    "url": "https://openclassactions.com/settlements/data-breaches/johnson-controls-data-breach-settlement.php",
-   "claim_url": null,
+   "claim_url": "https://forms.ksacms.com/efiling/fr/eform/johnsoncontrolsincidentadministration_claimform/new?form-version=1",
    "deadline": "2027-02-01",
    "deadline_text": "February 1, 2027",
    "opt_out": false,
@@ -4740,8 +4740,13 @@
    "proof_text": "ID/code from notice required",
    "region": "",
    "category": "data breaches",
-   "summary": "",
-   "also": [],
+   "summary": "Johnson Controls has agreed to a $5.47 million class action settlement to resolve claims it failed to protect consumers\u2019 private information in a 2023 data breach. The Johnson Controls settlement benefits individuals in the United States who were notified that their private information may have been compromised in a data breach involving Johnson Controls systems between Feb. 1 and Sept. 30, 2023. Plaintiffs claim the",
+   "also": [
+    {
+     "source": "Top Class Actions",
+     "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5-47m-johnson-controls-data-breach-class-action-settlement/"
+    }
+   ],
    "first_seen": "2026-11-09"
   },
   {
@@ -5200,7 +5205,7 @@
    "source": "OpenClassActions",
    "title": "Philly Pops Cancelled-Concert Ticket Settlement \u2014 $200,000 Fund",
    "url": "https://openclassactions.com/news/philly-pops-cancelled-concerts-ticket-class-action-settlement.php",
-   "claim_url": null,
+   "claim_url": "https://www.phillypopsclassaction.com/claimform.aspx",
    "deadline": "2027-02-09",
    "deadline_text": "February 9, 2027",
    "opt_out": false,
@@ -5212,8 +5217,13 @@
    "proof_text": "Claim Number & PIN from the notice required \u00b7 PA (Kimmel Center ticket buyers) \u00b7 pro rata, capped at the ticket price \u00b7 ~2,600 class members \u00b7 Hearing Feb. 10, 2027",
    "region": "",
    "category": "",
-   "summary": "",
-   "also": [],
+   "summary": "Encore Series Inc., doing business as The Philly Pops, has agreed to a $200,000 class action settlement to resolve claims it canceled concerts without refunding ticket costs. The Philly Pops settlement benefits individuals who paid for tickets to one or more of six Philly Pops concerts scheduled from Feb. 17 through June 25, 2023. The concerts were Get Up, Stand Up: The Encyclopedia of Soul; Pops Rocks Paul Simon, Ja",
+   "also": [
+    {
+     "source": "Top Class Actions",
+     "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/200k-philly-pops-ticket-refund-class-action-settlement/"
+    }
+   ],
    "first_seen": "2026-11-27"
   },
   {
@@ -6170,6 +6180,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-11-22"
+  },
+  {
+   "id": "oca:maison-solutions-securities-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Maison Solutions $2.65M Securities Settlement (MSS) \u2014 About $0.95 a Share",
+   "url": "https://openclassactions.com/settlements/securities/maison-solutions-securities-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-04-09",
+   "deadline_text": "April 9, 2027",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 0.95,
+   "payout_text": "About $0.95 a Share",
+   "proof_text": "Documentation required \u00b7 MSS Class A stock bought in or traceable to the Oct. 2023 IPO or Oct. 5 \u2013 Dec. 15, 2023 \u00b7 Approval hearing Feb. 22, 2027",
+   "region": "",
+   "category": "securities",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-04"
   },
   {
    "id": "oca:yasmin-yaz-canada-class-action-settlement",
