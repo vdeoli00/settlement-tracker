@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-05T08:00:14+00:00",
+ "updated": "2026-12-05T20:40:41+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 447
+   "count": 449
   },
   "Top Class Actions": {
    "ok": true,
-   "count": 77
+   "count": 76
   }
  },
  "items": [
@@ -4263,6 +4263,27 @@
    "first_seen": "2026-12-03"
   },
   {
+   "id": "oca:con-edison-flagger-wage-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Con Edison $615K Flagger Wage Settlement \u2014 Est. $276 Average",
+   "url": "https://openclassactions.com/settlements/wage-and-hours/con-edison-flagger-wage-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-01-25",
+   "deadline_text": "January 25, 2027",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 276.0,
+   "payout_text": "Est. $276 Average",
+   "proof_text": "Documentation required \u00b7 New York worksites only",
+   "region": "New York worksites only",
+   "category": "wage and hours",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-05"
+  },
+  {
    "id": "tca:cornwell-quality-tools-data-breach-class-action-settlement",
    "source": "Top Class Actions",
    "title": "Cornwell Quality Tools data breach class action settlement",
@@ -5729,6 +5750,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "oca:nyc-third-party-transfer-tpt-round-10-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "NYC Third Party Transfer Settlement \u2014 $60M, $25K Minimum",
+   "url": "https://openclassactions.com/settlements/real-estate/nyc-third-party-transfer-tpt-round-10-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-03-01",
+   "deadline_text": "March 1, 2027",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "$60M, $25K Minimum",
+   "proof_text": "Documentation required (ownership documents; Login ID and PIN from the notice to file online) \u00b7 former owners, HDFC co-ops and HDFC shareholders of the 64 Round 10 TPT properties \u00b7 NYC only",
+   "region": "NYC only",
+   "category": "real estate",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-05"
   },
   {
    "id": "oca:bofa-securities-treasury-restitution-fund",
