@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:40:41+00:00",
+ "updated": "2026-12-06T07:47:33+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
@@ -11,48 +11,6 @@
   }
  },
  "items": [
-  {
-   "id": "oca:google-csupo-california-android-cellular-data-350-million-settlement",
-   "source": "OpenClassActions",
-   "title": "Google $350M California Android Cellular Data Settlement (Csupo v. Google)",
-   "url": "https://openclassactions.com/news/google-csupo-california-android-cellular-data-350-million-settlement.php",
-   "claim_url": null,
-   "deadline": "2026-12-05",
-   "deadline_text": "December 5, 2026 (Payment Election)",
-   "opt_out": false,
-   "proof": "unknown",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": null,
-   "payout_text": "",
-   "proof_text": "Santa Clara Sup. Ct. 19-CV-352557 \u00b7 no claim form; optional Payment Election Form (Notice ID + Confirmation Code) to choose Zelle/PayPal/Venmo/ACH/virtual card; non-electors paid where possible \u00b7 pro rata, $100 cap \u00b7 Angeion \u00b7 no payment date",
-   "region": "",
-   "category": "",
-   "summary": "",
-   "also": [],
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "oca:hut-8-securities-class-action-settlement",
-   "source": "OpenClassActions",
-   "title": "Hut 8 $2.35M Securities Settlement (HUT)",
-   "url": "https://openclassactions.com/settlements/securities/hut-8-securities-class-action-settlement.php",
-   "claim_url": null,
-   "deadline": "2026-12-05",
-   "deadline_text": "December 5, 2026",
-   "opt_out": false,
-   "proof": "docs",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": null,
-   "payout_text": "",
-   "proof_text": "Documentation required",
-   "region": "",
-   "category": "securities",
-   "summary": "",
-   "also": [],
-   "first_seen": "2000-01-01"
-  },
   {
    "id": "oca:koppers-cicero-odor-class-action-settlement",
    "source": "OpenClassActions",
