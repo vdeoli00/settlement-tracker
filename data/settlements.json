@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:47:33+00:00",
+ "updated": "2026-12-06T20:42:03+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
@@ -6964,6 +6964,27 @@
    "first_seen": "2000-01-01"
   },
   {
+   "id": "oca:roundup-settlement-claim-form-opens-tomorrow-december-7",
+   "source": "OpenClassActions",
+   "title": "$7.25B Roundup Claim Form Opens Tomorrow, Dec. 7",
+   "url": "https://openclassactions.com/news/roundup-settlement-claim-form-opens-tomorrow-december-7.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Online Quick-Pay and Program Award Claim Package submission opens Dec 7, 2026 at WeedKillerClass.com \u00b7 Quick-Pay and Exigency Awards payable before Effective Date \u00b7 Stay of pending lawsuits deadline Dec 21, 2026 \u00b7 Subclass 1 registration due May 19, 2027",
+   "region": "",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-06"
+  },
+  {
    "id": "oca:hormel-seaboard-pork-class-action-settlement",
    "source": "OpenClassActions",
    "title": "$7.3M Hormel and Seaboard Pork Class Action Settlement",
@@ -8710,6 +8731,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2000-01-01"
+  },
+  {
+   "id": "oca:class-action-settlements-claims-open-deadlines-week-of-december-7-2026",
+   "source": "OpenClassActions",
+   "title": "Roundup Claims Open, 16 Deadlines: Week of Dec. 7",
+   "url": "https://openclassactions.com/news/class-action-settlements-claims-open-deadlines-week-of-december-7-2026.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Weekly roundup \u00b7 Roundup $7.25B claim form opens Dec 7, 2026 \u00b7 16 claim deadlines Dec 7\u201313 (Wayne Memorial, USC Arcadia, Pillsbury, Koppers, Suffolk County, Brockton, AdaptHealth, Baptist Drew County, STV, Harvard, Indegene, Kornit, McLean Mortgage, Bank of America, AirBit Club, Becton Dickinson Fair Fund)",
+   "region": "",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-06"
   },
   {
    "id": "oca:roundup-settlement-claim-forms-open-december-7-2026",
