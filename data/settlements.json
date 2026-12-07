@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-06T20:42:03+00:00",
+ "updated": "2026-12-07T08:32:25+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 449
+   "count": 450
   },
   "Top Class Actions": {
    "ok": true,
@@ -4675,6 +4675,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-10-29"
+  },
+  {
+   "id": "oca:dennys-new-york-unpaid-wages-settlement",
+   "source": "OpenClassActions",
+   "title": "Denny\u2019s New York $440K Unpaid Wages Settlement",
+   "url": "https://openclassactions.com/settlements/dennys-new-york-unpaid-wages-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-01-31",
+   "deadline_text": "January 31, 2027",
+   "opt_out": false,
+   "proof": "notice_id",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "ID/code from notice required (Claimant ID) \u00b7 Western New York Denny\u2019s workers (Reveille / Top Line franchises) \u00b7 extended from October 31, 2026",
+   "region": "",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-07"
   },
   {
    "id": "oca:rapid-investments-axiom-bank-release-card-class-action-settlement",
