@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08T02:17:19+00:00",
+ "updated": "2026-12-08T18:45:11+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 451
+   "count": 449
   },
   "Top Class Actions": {
    "ok": true,
@@ -3162,27 +3162,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "tca:3-3m-legacy-professionals-data-breach-class-action-settlement",
-   "source": "Top Class Actions",
-   "title": "$3.3M Legacy Professionals data breach class action settlement",
-   "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/3-3m-legacy-professionals-data-breach-class-action-settlement/",
-   "claim_url": "https://forms.ksacms.com/efiling/fr/tform/johnsonvlegacy_claimform/new?form-version=1",
-   "deadline": "2027-01-12",
-   "deadline_text": "01/12/2027",
-   "opt_out": false,
-   "proof": "docs",
-   "no_proof_option": true,
-   "no_proof_amount": null,
-   "payout_max": 5000.0,
-   "payout_text": "Up to $5,000 in documented losses or an alternative $75 pro rata cash payment",
-   "proof_text": "Proof of purchase: Documentation of out-of-pocket losses, such as receipts, invoices, credit card statements, phone bills or other documentation.",
-   "region": "",
-   "category": "",
-   "summary": "Legacy Professionals has agreed to pay a $3.3 million class action settlement to resolve claims that unauthorized third parties accessed consumers\u2019 personal information in the Legacy Professionals data breach in 2024. The Legacy Professionals settlement benefits individuals whose personal or health information was potentially accessible in the data breach, including those who received a breach notification. The Legac",
-   "also": [],
-   "first_seen": "2026-12-08"
-  },
-  {
    "id": "tca:3-9m-expressvpn-automatic-renewal-class-action-settlement",
    "source": "Top Class Actions",
    "title": "$3.9M ExpressVPN automatic renewal class action settlement",
@@ -3249,6 +3228,32 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-11-13"
+  },
+  {
+   "id": "oca:legacy-professionals-data-breach-settlement",
+   "source": "OpenClassActions",
+   "title": "Legacy Professionals $3.3M Data Breach Settlement \u2014 Est. $75 or Up to $5,000",
+   "url": "https://openclassactions.com/settlements/data-breaches/legacy-professionals-data-breach-settlement.php",
+   "claim_url": "https://forms.ksacms.com/efiling/fr/tform/johnsonvlegacy_claimform/new?form-version=1",
+   "deadline": "2027-01-12",
+   "deadline_text": "January 12, 2027",
+   "opt_out": false,
+   "proof": "notice_id",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 5000.0,
+   "payout_text": "Est. $75 or Up to $5,000",
+   "proof_text": "Class Member ID from notice required \u00b7 Johnson v. Legacy Professionals, LLP, Cook Cnty. Ill. 2025CH00542 \u00b7 hearing Jan 26, 2027 \u00b7 Kroll",
+   "region": "",
+   "category": "data breaches",
+   "summary": "Legacy Professionals has agreed to pay a $3.3 million class action settlement to resolve claims that unauthorized third parties accessed consumers\u2019 personal information in the Legacy Professionals data breach in 2024. The Legacy Professionals settlement benefits individuals whose personal or health information was potentially accessible in the data breach, including those who received a breach notification. The Legac",
+   "also": [
+    {
+     "source": "Top Class Actions",
+     "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/3-3m-legacy-professionals-data-breach-class-action-settlement/"
+    }
+   ],
+   "first_seen": "2026-12-08"
   },
   {
    "id": "oca:new-york-school-of-interior-design-data-breach-settlement",
@@ -3470,7 +3475,7 @@
    "source": "OpenClassActions",
    "title": "Retina Consultants of America $4.5M Pixel Tracking Settlement",
    "url": "https://openclassactions.com/settlements/pixel-tracking/retina-consultants-of-america-pixel-tracking-class-action-settlement.php",
-   "claim_url": null,
+   "claim_url": "https://retinasettlement.pnclassaction.com",
    "deadline": "2027-01-15",
    "deadline_text": "January 15, 2027",
    "opt_out": false,
@@ -3478,12 +3483,17 @@
    "no_proof_option": false,
    "no_proof_amount": null,
    "payout_max": null,
-   "payout_text": "",
+   "payout_text": "A class-rated pro rata cash payment",
    "proof_text": "no documents; paper form asks Claim ID if known \u00b7 Goodman v. Illinois Retina Associates (Retina Consultants of America), Cook Cnty. Ill. 2026-CH-05572 \u00b7 $1,175,160 Portal / $3,324,840 Visitor subclasses \u00b7 hearing Feb 22, 2027 \u00b7 Eisner Advisory Group",
    "region": "",
    "category": "pixel tracking",
-   "summary": "",
-   "also": [],
+   "summary": "Retina Consultants of America has agreed to a $4.5 million class action settlement to resolve claims it shared website and patient portal visitors\u2019 information with third parties without their consent. The Retina Consultants of America settlement benefits U.S. residents who accessed patient portal pages on websites operated by Retina Consultants of America or related retinal practices from Oct. 24, 2019, through Oct.",
+   "also": [
+    {
+     "source": "Top Class Actions",
+     "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/4-5m-retina-consultants-of-america-data-privacy-class-action-settlement/"
+    }
+   ],
    "first_seen": "2026-11-19"
   },
   {
@@ -4874,6 +4884,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "oca:north-county-oral-facial-surgery-center-california-wage-paga-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "North County Oral & Facial Surgery $244K California Wage Settlement \u2014 Automatic",
+   "url": "https://openclassactions.com/settlements/paga/north-county-oral-facial-surgery-center-california-wage-paga-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-02-04",
+   "deadline_text": "February 4, 2027 (Opt-Out)",
+   "opt_out": true,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Automatic",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 California hourly employees",
+   "region": "",
+   "category": "paga",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-08"
   },
   {
    "id": "oca:winix-true-hepa-air-purifier-class-action-settlement",
@@ -7513,6 +7544,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-10-20"
+  },
+  {
+   "id": "oca:class-action-news-today-december-8-2026",
+   "source": "OpenClassActions",
+   "title": "Class Action News Dec. 8: 5 Deadlines Today, New Cases",
+   "url": "https://openclassactions.com/news/class-action-news-today-december-8-2026.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Daily roundup \u00b7 5 claim deadlines Dec. 8 (Suffolk County red-light fees, Brockton NHC breach, AdaptHealth NC $3,500 tier, Baptist Health Drew County breach, STV WA job postings) \u00b7 new: Legacy Professionals breach (claims to Jan. 12, 2027), North County Oral & Facial Surgery wage (automatic) \u00b7 proposed: Pradaxa Qu\u00e9bec, CIRO, Hyundai/Kia Canada engines, WV American Water, Synapse\u2013Evolve \u00b7 new suits: Ford Bronco Sport/Escape CO, 4 TCPA (Vitamin Shoppe, Avis, Max Lend/Consolidately, Drivesmart/Agory) \u00b7 NYT v. SpaceXSI",
+   "region": "",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-08"
   },
   {
    "id": "oca:class-action-settlements-claims-open-deadlines-week-of-december-7-2026",
