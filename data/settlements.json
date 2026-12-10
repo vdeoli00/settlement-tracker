@@ -1,84 +1,16 @@
 {
- "updated": "2026-12-09T11:40:30+00:00",
+ "updated": "2026-12-10T03:18:26+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 451
+   "count": 452
   },
   "Top Class Actions": {
    "ok": true,
-   "count": 76
+   "count": 77
   }
  },
  "items": [
-  {
-   "id": "tca:bath-fitter-data-breach-class-action-settlement",
-   "source": "Top Class Actions",
-   "title": "Bath Fitter data breach class action settlement",
-   "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/bath-fitter-data-breach-class-action-settlement/",
-   "claim_url": "https://nbssettlement.com/documents/claim-form",
-   "deadline": "2026-12-09",
-   "deadline_text": "12/09/2026",
-   "opt_out": false,
-   "proof": "docs",
-   "no_proof_option": true,
-   "no_proof_amount": null,
-   "payout_max": 4610.0,
-   "payout_text": "Up to $4,610 in documented losses or an estimated $75 cash payment",
-   "proof_text": "Proof of purchase: Individuals submitting claims for out-of-pocket losses must provide their name and current address, documentation (such as receipts or invoices) supporting their claim and a brief description of the documentation explaining the nature of the loss, if it is not apparent from the documentation alone. Those submitting claims for attested time must provide an attestation and a brief description of the actions they took in response to the security incidents, along with the time spent on each action.",
-   "region": "",
-   "category": "",
-   "summary": "National Bath Systems LLC, doing business as Bath Fitter, has agreed to a class action settlement to resolve claims it failed to protect employees\u2019 personal information from two data breaches, one in 2024 and the other in 2026. The Bath Fitter settlement benefits U.S. residents who worked for Bath Fitter or one of its affiliates on or before May 13, 2026, and whose personal information may have been accessed or acqui",
-   "also": [],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "oca:harvard-morgue-donor-families-class-action-settlement",
-   "source": "OpenClassActions",
-   "title": "Harvard $53M Morgue Settlement for Donor Families",
-   "url": "https://openclassactions.com/settlements/harvard-morgue-donor-families-class-action-settlement.php",
-   "claim_url": "https://harvardmorguesettlement.com/form/claim",
-   "deadline": "2026-12-09",
-   "deadline_text": "December 9, 2026",
-   "opt_out": false,
-   "proof": "docs",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": null,
-   "payout_text": "",
-   "proof_text": "Documentation required \u00b7 relatives and designees of Harvard Anatomical Gift Program donors",
-   "region": "",
-   "category": "",
-   "summary": "Harvard University has agreed to pay $53 million in a class action settlement to resolve claims that it failed to safeguard human remains donated to its anatomical gift program. The Harvard settlement benefits individuals who are a spouse, registered domestic partner, child, parent, sibling or grandchild of a person who donated their body to the Harvard Anatomical Gift Program and whose body left the Harvard Morgue f",
-   "also": [
-    {
-     "source": "Top Class Actions",
-     "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/53m-harvard-morgue-class-action-settlement/"
-    }
-   ],
-   "first_seen": "2000-01-01"
-  },
-  {
-   "id": "oca:indegene-tcpa-junk-fax-class-action-settlement",
-   "source": "OpenClassActions",
-   "title": "Indegene Junk Fax Settlement \u2014 Up to $250 Per Fax",
-   "url": "https://openclassactions.com/settlements/tcpa/indegene-tcpa-junk-fax-class-action-settlement.php",
-   "claim_url": null,
-   "deadline": "2026-12-09",
-   "deadline_text": "December 9, 2026",
-   "opt_out": false,
-   "proof": "notice_id",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": 250.0,
-   "payout_text": "Up to $250 Per Fax",
-   "proof_text": "ID/code from notice required",
-   "region": "",
-   "category": "tcpa",
-   "summary": "",
-   "also": [],
-   "first_seen": "2000-01-01"
-  },
   {
    "id": "oca:kornit-digital-securities-class-action-settlement",
    "source": "OpenClassActions",
@@ -789,27 +721,6 @@
    "region": "",
    "category": "securities",
    "summary": "",
-   "also": [],
-   "first_seen": "2000-01-01"
-  },
-  {
-   "id": "tca:toyota-air-bag-control-units-78-5m-class-action-settlement",
-   "source": "Top Class Actions",
-   "title": "Toyota air bag control units $78.5M class action settlement",
-   "url": "https://topclassactions.com/lawsuit-settlements/consumer-products/auto-news/toyota-air-bag-control-units-78-5m-class-action-settlement/",
-   "claim_url": "http://www.airbagcontrolunitsettlement.com/DynamicForms2/6655/Form/82f55fba-6714-4652-9fff-7d8312ab05d9",
-   "deadline": "2026-12-16",
-   "deadline_text": "12/16/2026",
-   "opt_out": false,
-   "proof": "docs",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": null,
-   "payout_text": "",
-   "proof_text": "Proof of purchase: Documentation of out-of-pocket expenses",
-   "region": "",
-   "category": "",
-   "summary": "Update: The court granted this settlement final approval Nov. 28, 2023. An appeal to the settlement was filed on December 28, 2023. Claims will not be paid until the appeal is resolved. Let Top Class Actions know when you receive a check in the comments section below or on our Settlements & Payouts Facebook group . Toyota has agreed to a $78.5 million class action lawsuit settlement to resolve claims its vehicles wer",
    "also": [],
    "first_seen": "2000-01-01"
   },
@@ -3843,6 +3754,27 @@
    "first_seen": "2026-11-11"
   },
   {
+   "id": "tca:1-2m-7tabz-addiction-risk-class-action-settlement",
+   "source": "Top Class Actions",
+   "title": "$1.2M 7Tabz addiction risk class action settlement",
+   "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-2m-7tabz-addiction-risk-class-action-settlement/",
+   "claim_url": "https://www.7tabzsettlement.com/claims_filing.html",
+   "deadline": "2027-01-22",
+   "deadline_text": "01/22/2027",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": true,
+   "no_proof_amount": null,
+   "payout_max": 185.0,
+   "payout_text": "Up to $185 for direct consumers and up to $125 for retail consumers",
+   "proof_text": "Proof of purchase: Retail class members must identify at least one place where they purchased the products, such as a store name and city or a website. Direct-to-consumer class members may submit a receipt, order confirmation or bank or credit card statement that identifies the products as 7Tabz brand, shows the amount paid and reflects a purchase during the class period. Alternatively, they may submit a document that does not identify the 7Tabz brand, along with a photograph of the product packaging.",
+   "region": "",
+   "category": "",
+   "summary": "7Tabz has agreed to a $1.2 million class action settlement to resolve claims it failed to disclose the addiction, dependence and withdrawal risks of its products. The 7Tabz settlement benefits individuals in the United States who purchased one or more 7Tabz products for personal use, not resale, between Jan. 1, 2024, and Oct. 23, 2026. It includes a direct-to-consumer class for buyers who purchased directly from 7Tab",
+   "also": [],
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "oca:7tabz-class-action-settlement",
    "source": "OpenClassActions",
    "title": "7Tabz 7-OH Settlement \u2014 $100 Automatic or $40 Claim",
@@ -4192,6 +4124,27 @@
     }
    ],
    "first_seen": "2026-10-28"
+  },
+  {
+   "id": "oca:el-sobrante-landfill-odor-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "El Sobrante Landfill $1M Odor Settlement (Corona, CA)",
+   "url": "https://openclassactions.com/settlements/environmental/el-sobrante-landfill-odor-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-01-26",
+   "deadline_text": "January 26, 2027",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Documentation required \u00b7 Corona, CA-area homeowners and renters \u00b7 Opt-out/objection deadline Jan. 11, 2027",
+   "region": "",
+   "category": "environmental",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-10"
   },
   {
    "id": "oca:eyecare-partners-data-breach-settlement",
@@ -6607,6 +6560,27 @@
    "first_seen": "2000-01-01"
   },
   {
+   "id": "tca:toyota-air-bag-control-units-78-5m-class-action-settlement",
+   "source": "Top Class Actions",
+   "title": "Toyota air bag control units $78.5M class action settlement",
+   "url": "https://topclassactions.com/lawsuit-settlements/consumer-products/auto-news/toyota-air-bag-control-units-78-5m-class-action-settlement/",
+   "claim_url": "https://www.airbagcontrolunitsettlement.com/other/claimformselection",
+   "deadline": "2028-12-11",
+   "deadline_text": "12/11/2028",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Proof of purchase: Documentation of out-of-pocket expenses",
+   "region": "",
+   "category": "",
+   "summary": "Update: The court granted this settlement final approval Nov. 28, 2023. An appeal to the settlement was filed on December 28, 2023. Claims will not be paid until the appeal is resolved. Let Top Class Actions know when you receive a check in the comments section below or on our Settlements & Payouts Facebook group . Toyota has agreed to a $78.5 million class action lawsuit settlement to resolve claims its vehicles wer",
+   "also": [],
+   "first_seen": "2000-01-01"
+  },
+  {
    "id": "oca:kucoin-new-york-attorney-general-customer-claims",
    "source": "OpenClassActions",
    "title": "KuCoin New York Customer Claims \u2014 $16.77M Returned",
@@ -8129,6 +8103,27 @@
    "first_seen": "2026-12-04"
   },
   {
+   "id": "oca:lithia-motors-oregon-attorney-general-settlement",
+   "source": "OpenClassActions",
+   "title": "Lithia Motors Oregon Settlement \u2014 Automatic Refunds for New-Car Buyers",
+   "url": "https://openclassactions.com/settlements/consumer-protection/lithia-motors-oregon-attorney-general-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "None \u2014 automatic refund, payments expected first half of 2027",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Automatic Refunds for New-Car Buyers",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 OR residents",
+   "region": "OR residents",
+   "category": "consumer protection",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "oca:little-giant-ladder-rapid-lock-recall",
    "source": "OpenClassActions",
    "title": "Little Giant Ladder Recall \u2014 3.66 Million Ladders, Free Repair Kit",
@@ -8484,27 +8479,6 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-11-13"
-  },
-  {
-   "id": "oca:pensacola-energy-natural-gas-franchise-fee-settlement",
-   "source": "OpenClassActions",
-   "title": "Pensacola Energy $12.6M Franchise Fee Settlement \u2014 Former Customers Must Claim",
-   "url": "https://openclassactions.com/settlements/pensacola-energy-natural-gas-franchise-fee-settlement.php",
-   "claim_url": null,
-   "deadline": null,
-   "deadline_text": "October 2026 (exact date on the official site)",
-   "opt_out": false,
-   "proof": "docs",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": null,
-   "payout_text": "Former Customers Must Claim",
-   "proof_text": "Former customers only \u00b7 ID detail required (DL, SSN last 4, DOB or customer number)",
-   "region": "Former customers only",
-   "category": "",
-   "summary": "",
-   "also": [],
-   "first_seen": "2000-01-01"
   },
   {
    "id": "oca:prestige-financial-services-repossession-class-action-settlement",
