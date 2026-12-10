@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-10T03:18:26+00:00",
+ "updated": "2026-12-10T23:04:29+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 452
+   "count": 460
   },
   "Top Class Actions": {
    "ok": true,
-   "count": 77
+   "count": 78
   }
  },
  "items": [
@@ -188,6 +188,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2000-01-01"
+  },
+  {
+   "id": "oca:cbot-wheat-futures-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "$10M CBOT Wheat Futures Settlement \u2014 Cargill & The Andersons",
+   "url": "https://openclassactions.com/settlements/antitrust/cbot-wheat-futures-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2026-12-14",
+   "deadline_text": "December 14, 2026",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Cargill & The Andersons",
+   "proof_text": "Documentation required (trade-by-trade details)",
+   "region": "",
+   "category": "antitrust",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-10"
   },
   {
    "id": "tca:2-7m-zumba-privacy-class-action-settlement",
@@ -1113,6 +1134,27 @@
    "first_seen": "2000-01-01"
   },
   {
+   "id": "oca:big-joe-california-north-wage-paga-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Big Joe California North $350K Wage & PAGA Settlement \u2014 Automatic Payment",
+   "url": "https://openclassactions.com/settlements/paga/big-joe-california-north-wage-paga-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2026-12-21",
+   "deadline_text": "December 21, 2026 (Opt-Out)",
+   "opt_out": true,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Automatic Payment",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 Lagpacan v. Big Joe California North, Alameda Super. Ct. 25CV122747 \u00b7 CA hourly/non-exempt employees, May 13, 2021 \u2013 preliminary approval \u00b7 est. ~$11.49 per workweek (OCA estimate) \u00b7 final approval hearing March 23, 2027 \u00b7 CPT Group",
+   "region": "",
+   "category": "paga",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "oca:connectamerica-tcpa-prerecorded-calls-class-action-settlement",
    "source": "OpenClassActions",
    "title": "ConnectAmerica Robocall Settlement \u2014 An Estimated $275",
@@ -1956,6 +1998,27 @@
    "first_seen": "2026-11-22"
   },
   {
+   "id": "oca:tennessee-mariner-finance-restitution-settlement",
+   "source": "OpenClassActions",
+   "title": "Tennessee Mariner Finance $1M Restitution \u2014 Automatic Payment",
+   "url": "https://openclassactions.com/settlements/consumer-protection/tennessee-mariner-finance-restitution-settlement.php",
+   "claim_url": null,
+   "deadline": "2026-12-30",
+   "deadline_text": "December 30, 2026 (Payment Method)",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Automatic Payment",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 Tennessee Mariner Finance borrowers with 2018\u20132022 loans carrying five or more add-on products \u00b7 plus $10.1M debt cancellation \u00b7 Tennessee AG consent judgment, E.D. Pa. 2:22-cv-03253 \u00b7 Rust Consulting",
+   "region": "",
+   "category": "consumer protection",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "oca:marqeta-securities-class-action-settlement",
    "source": "OpenClassActions",
    "title": "$13M Marqeta Securities Settlement (MQ)",
@@ -2358,6 +2421,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2000-01-01"
+  },
+  {
+   "id": "oca:veryable-illinois-attorney-general-misclassification-settlement",
+   "source": "OpenClassActions",
+   "title": "Veryable $320K Illinois Overtime Settlement \u2014 Late Claims Open",
+   "url": "https://openclassactions.com/settlements/wage-and-hours/veryable-illinois-attorney-general-misclassification-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-01-04",
+   "deadline_text": "January 4, 2027 (late claims)",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Late Claims Open",
+   "proof_text": "Login from notice required \u00b7 IL residents (874 listed workers)",
+   "region": "IL residents (874 listed workers)",
+   "category": "wage and hours",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-10"
   },
   {
    "id": "tca:7-75m-seatgeek-ticket-fee-class-action-settlement",
@@ -3910,20 +3994,25 @@
    "source": "OpenClassActions",
    "title": "UI Community HomeCare $2M Data Breach Settlement",
    "url": "https://openclassactions.com/settlements/data-breaches/ui-community-homecare-data-breach-settlement.php",
-   "claim_url": null,
+   "claim_url": "https://www.homecaredataincident.com/submit-claim",
    "deadline": "2027-01-24",
    "deadline_text": "January 24, 2027",
    "opt_out": false,
    "proof": "notice_id",
    "no_proof_option": false,
    "no_proof_amount": null,
-   "payout_max": null,
-   "payout_text": "",
+   "payout_max": 2000.0,
+   "payout_text": "Up to $2,000 in out-of-pocket losses or a pro rata cash payment",
    "proof_text": "ID/code from notice required",
    "region": "",
    "category": "data breaches",
-   "summary": "",
-   "also": [],
+   "summary": "UI Community HomeCare has agreed to a $2 million class action settlement to resolve claims it allowed unauthorized access to files that may have contained consumers\u2019 private information. The UI Community HomeCare settlement benefits U.S. residents whose private information may have been compromised in a July 3, 2025, data breach and who received a data breach notice from UI Community HomeCare or University of Iowa He",
+   "also": [
+    {
+     "source": "Top Class Actions",
+     "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2m-ui-community-homecare-data-breach-class-action-settlement/"
+    }
+   ],
    "first_seen": "2026-11-22"
   },
   {
@@ -4187,6 +4276,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-10-19"
+  },
+  {
+   "id": "tca:131-5m-doordash-unpaid-wages-regulatory-settlement",
+   "source": "Top Class Actions",
+   "title": "$131.5M DoorDash unpaid wages regulatory settlement",
+   "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/131-5m-doordash-unpaid-wages-regulatory-settlement/",
+   "claim_url": null,
+   "deadline": "2027-01-27",
+   "deadline_text": "01/27/2027",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "",
+   "region": "",
+   "category": "",
+   "summary": "DoorDash has agreed to a $131.5 million regulatory settlement with the New York City Department of Consumer and Worker Protection (DCWP) to resolve claims it failed to pay some delivery workers all their wages, on time or at the required minimum rate. The DoorDash settlement benefits delivery workers who performed trips in New York City and whom the city and DoorDash identified as entitled to compensation for unpaid ",
+   "also": [],
+   "first_seen": "2026-12-10"
   },
   {
    "id": "oca:academy-mortgage-data-breach-settlement",
@@ -4923,6 +5033,27 @@
    "first_seen": "2026-10-20"
   },
   {
+   "id": "oca:designed-receivable-solutions-data-breach-settlement",
+   "source": "OpenClassActions",
+   "title": "Designed Receivable Solutions $1.2M Data Breach Settlement \u2014 $50 Cash, $150 More in California",
+   "url": "https://openclassactions.com/settlements/data-breaches/designed-receivable-solutions-data-breach-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-02-08",
+   "deadline_text": "February 8, 2027",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 150.0,
+   "payout_text": "$50 Cash, $150 More in California",
+   "proof_text": "Unique ID and PIN from the postcard notice required online \u00b7 Medley et al. v. Designed Receivable Solutions, Inc., Stanislaus Super. Ct. No. CV-25-003643 \u00b7 U.S. residents whose information was potentially accessible in the January 22, 2024 DRSI data incident (about 585,035 people) \u00b7 est. $50 pro rata, +$150 for California residents as of Jan. 22, 2024, up to $2,500 documented losses, 1 year credit monitoring \u00b7 $1.2M fund \u00b7 final approval hearing Feb. 26, 2027 \u00b7 Epiq",
+   "region": "U.S. residents whose information was potentially accessible in the January 22, 2024 DRSI data incident (about 585,035 people)",
+   "category": "data breaches",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "oca:laguna-honda-hospital-patients-rights-class-action-settlement",
    "source": "OpenClassActions",
    "title": "Laguna Honda Hospital $5.75M Settlement \u2014 Paid Automatically",
@@ -5603,6 +5734,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2000-01-01"
+  },
+  {
+   "id": "oca:bcny-business-council-new-york-data-breach-settlement",
+   "source": "OpenClassActions",
+   "title": "Business Council of New York State Data Breach Settlement \u2014 $40 or Up to $5,000",
+   "url": "https://openclassactions.com/settlements/data-breaches/bcny-business-council-new-york-data-breach-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-03-09",
+   "deadline_text": "March 9, 2027",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 5000.0,
+   "payout_text": "$40 or Up to $5,000",
+   "proof_text": "LoginID and PIN from the notice required online \u00b7 Sokolowski v. The Business Council of New York State, N.Y. Sup. Ct. Nassau County Index No. 609068/2026 \u00b7 about 47,311 people notified of the February 2025 BCNY ransomware attack \u00b7 $40 alternate cash (no documents, $100,000 aggregate cap) or up to $5,000 documented losses \u00b7 two years of CyEx credit monitoring \u00b7 final approval hearing March 11, 2027 (videoconference) \u00b7 Simpluris",
+   "region": "",
+   "category": "data breaches",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-10"
   },
   {
    "id": "oca:sema4-genedx-securities-class-action-settlement",
@@ -6985,6 +7137,27 @@
    "first_seen": "2000-01-01"
   },
   {
+   "id": "oca:alliance-ground-international-newark-airport-back-wage-settlement",
+   "source": "OpenClassActions",
+   "title": "Alliance Ground International $1.67M Newark Airport Back Wage Settlement",
+   "url": "https://openclassactions.com/settlements/wage-and-hours/alliance-ground-international-newark-airport-back-wage-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "Automatic Payment",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 135 AGI workers at Newark Airport, audit period Oct. 1, 2022\u2013Nov. 24, 2024 \u00b7 NJDOL Healthy Terminals Act settlement announced Dec. 4, 2026",
+   "region": "",
+   "category": "wage and hours",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "oca:amazon-pennsylvania-unpaid-wages-class-action-settlement",
    "source": "OpenClassActions",
    "title": "Amazon $3M Pennsylvania Unpaid-Wages Settlement \u2014 Automatic Payments",
@@ -7109,6 +7282,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-12-03"
+  },
+  {
+   "id": "oca:majco-big-brand-tire-california-wage-paga-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Big Brand Tire $2.3M Wage & PAGA Settlement \u2014 Automatic Payment",
+   "url": "https://openclassactions.com/settlements/paga/majco-big-brand-tire-california-wage-paga-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "No claim form required",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Automatic Payment",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 CA non-exempt Majco / ATV Canter workers (Big Brand Tire & Service, American Tire Depot), Sep 2 2020 \u2013 Apr 3 2026 by subclass \u00b7 opt-out deadline February 8, 2027",
+   "region": "",
+   "category": "paga",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-10"
   },
   {
    "id": "oca:block-inc-securities-class-action-settlement",
@@ -8061,6 +8255,27 @@
    "first_seen": "2026-11-22"
   },
   {
+   "id": "oca:kindercare-oregon-boli-wage-settlement",
+   "source": "OpenClassActions",
+   "title": "KinderCare Oregon Wage Settlement \u2014 $850 Each to 156 Workers",
+   "url": "https://openclassactions.com/settlements/wage-and-hours/kindercare-oregon-boli-wage-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "Automatic Payment",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 850.0,
+   "payout_text": "$850 Each to 156 Workers",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 $850 each to 156 employees of four Oregon KinderCare centers, April 1\u2013June 30, 2024 \u00b7 Oregon BOLI Case No. 24-1006, paid through BOLI",
+   "region": "",
+   "category": "wage and hours",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "oca:lx-hausys-tn-visa-workers-class-action-settlement",
    "source": "OpenClassActions",
    "title": "LX Hausys TN Visa Worker Settlement \u2014 $2.73M, Est. $6,896 to $17,572",
@@ -8227,6 +8442,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2000-01-01"
+  },
+  {
+   "id": "oca:mechanics-bank-california-wage-paga-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Mechanics Bank $3.05M California Wage Settlement \u2014 Automatic Payment",
+   "url": "https://openclassactions.com/settlements/wage-and-hours/mechanics-bank-california-wage-paga-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "Automatic Payment",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Automatic Payment",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 Gonzales v. Mechanics Bank, Contra Costa Super. Ct. C22-02261 \u00b7 CA non-exempt Mechanics Bank / Rabobank, N.A. employees, Oct 20 2018 \u2013 Nov 12 2024 \u00b7 about 2,163 paid, est. average $834 by workweek \u00b7 final approval granted Dec 2, 2026 \u00b7 Apex Class Action",
+   "region": "",
+   "category": "wage and hours",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-10"
   },
   {
    "id": "oca:melissa-doug-fire-truck-activity-board-recall",
