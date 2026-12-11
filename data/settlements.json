@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T23:04:29+00:00",
+ "updated": "2026-12-11T15:22:32+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 460
+   "count": 462
   },
   "Top Class Actions": {
    "ok": true,
@@ -11,48 +11,6 @@
   }
  },
  "items": [
-  {
-   "id": "oca:kornit-digital-securities-class-action-settlement",
-   "source": "OpenClassActions",
-   "title": "Kornit Digital $19.5M Securities Settlement (KRNT)",
-   "url": "https://openclassactions.com/settlements/securities/kornit-digital-securities-class-action-settlement.php",
-   "claim_url": null,
-   "deadline": "2026-12-10",
-   "deadline_text": "December 10, 2026",
-   "opt_out": false,
-   "proof": "docs",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": null,
-   "payout_text": "",
-   "proof_text": "Documentation required",
-   "region": "",
-   "category": "securities",
-   "summary": "",
-   "also": [],
-   "first_seen": "2000-01-01"
-  },
-  {
-   "id": "oca:mclean-mortgage-data-breach-settlement",
-   "source": "OpenClassActions",
-   "title": "McLean Mortgage Data Breach Settlement \u2014 $45 Cash or Up to $4,000",
-   "url": "https://openclassactions.com/settlements/data-breaches/mclean-mortgage-data-breach-settlement.php",
-   "claim_url": null,
-   "deadline": "2026-12-10",
-   "deadline_text": "December 10, 2026",
-   "opt_out": false,
-   "proof": "notice_id",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": 4000.0,
-   "payout_text": "$45 Cash or Up to $4,000",
-   "proof_text": "ID/code from notice required",
-   "region": "",
-   "category": "data breaches",
-   "summary": "",
-   "also": [],
-   "first_seen": "2000-01-01"
-  },
   {
    "id": "oca:airbit-club-doj-victim-fund-remission",
    "source": "OpenClassActions",
@@ -4645,6 +4603,27 @@
    "first_seen": "2026-11-09"
   },
   {
+   "id": "oca:midland-credit-management-pennsylvania-fdcpa-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Midland Credit Management $25 FDCPA Settlement \u2014 Automatic Payment",
+   "url": "https://openclassactions.com/settlements/consumer-protection/midland-credit-management-pennsylvania-fdcpa-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-02-01",
+   "deadline_text": "February 1, 2027 (Opt-Out)",
+   "opt_out": true,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 25.0,
+   "payout_text": "Automatic Payment",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 PA residents \u00b7 $114,375 fund, $25 each \u00b7 Butela v. Midland Credit Management, W.D. Pa. 2:20-cv-01612 \u00b7 American Legal Claims Service",
+   "region": "PA residents",
+   "category": "consumer protection",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "oca:spokeo-teaser-profile-class-action-settlement",
    "source": "OpenClassActions",
    "title": "Spokeo $10M Teaser Profile Settlement \u2014 Est. $8 to $748",
@@ -5395,6 +5374,27 @@
    "first_seen": "2026-11-25"
   },
   {
+   "id": "oca:food-for-the-poor-data-breach-settlement",
+   "source": "OpenClassActions",
+   "title": "Food for the Poor Data Breach Settlement \u2014 $75 Cash or Up to $2,500",
+   "url": "https://openclassactions.com/settlements/data-breaches/food-for-the-poor-data-breach-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-02-17",
+   "deadline_text": "February 17, 2027",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 2500.0,
+   "payout_text": "$75 Cash or Up to $2,500",
+   "proof_text": "Documentation required (online form requires SSN or EIN on a W-9; receipts for documented losses) \u00b7 Capps v. Food for the Poor, Inc., Fla. 17th Jud. Cir. (Broward County) No. CACE-26-013669 \u00b7 about 52,286 U.S. residents whose data was potentially compromised in the Sept. 2\u20136, 2024 Food for the Poor network breach \u00b7 $75 alternate cash or up to $2,500 documented losses, both pro rata under a $450,000 cap, plus 1 year IDX credit monitoring \u00b7 final approval hearing Mar. 4, 2027 \u00b7 Angeion Group",
+   "region": "about 52,286 U.S. residents whose data was potentially compromised in the Sept. 2\u20136, 2024 Food for the Poor network breach",
+   "category": "data breaches",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "oca:xarelto-canada-bleeding-settlement-claims-open",
    "source": "OpenClassActions",
    "title": "Xarelto Canada Bleeding Settlement \u2014 $4.5 Million to $5.25 Million CAD",
@@ -5503,6 +5503,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-11-02"
+  },
+  {
+   "id": "oca:new-mexico-unemployment-overpayment-settlement",
+   "source": "OpenClassActions",
+   "title": "New Mexico Pandemic Unemployment Overpayment Settlement \u2014 Debt Waivers and Refunds",
+   "url": "https://openclassactions.com/settlements/new-mexico-unemployment-overpayment-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-02-21",
+   "deadline_text": "February 21, 2027",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Debt Waivers and Refunds",
+   "proof_text": "DWS unemployment account login (or apply by phone or in person) \u00b7 Duran v. New Mexico Department of Workforce Solutions, N.M. 1st Jud. Dist. Ct. No. D-101-CV-2023-00698 \u00b7 people assessed overpayments of federal pandemic unemployment benefits (PUA, PEUC, FPUC) from 2020\u20132021 who did not commit fraud, est. 60,000 \u00b7 individualized waiver of the federal pandemic overpayment plus refund of amounts collected; no fixed fund \u00b7 approved January 2025",
+   "region": "",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-11"
   },
   {
    "id": "oca:access-sports-medicine-data-breach-settlement",
