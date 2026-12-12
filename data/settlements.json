@@ -1,131 +1,16 @@
 {
- "updated": "2026-12-11T15:22:32+00:00",
+ "updated": "2026-12-12T09:44:25+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 462
+   "count": 464
   },
   "Top Class Actions": {
    "ok": true,
-   "count": 78
+   "count": 77
   }
  },
  "items": [
-  {
-   "id": "oca:airbit-club-doj-victim-fund-remission",
-   "source": "OpenClassActions",
-   "title": "AirBit Club Victim Fund \u2014 DOJ Remission Petitions",
-   "url": "https://openclassactions.com/settlements/airbit-club-doj-victim-fund-remission.php",
-   "claim_url": null,
-   "deadline": "2026-12-11",
-   "deadline_text": "December 11, 2026",
-   "opt_out": false,
-   "proof": "docs",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": null,
-   "payout_text": "DOJ Remission Petitions",
-   "proof_text": "Documentation required",
-   "region": "",
-   "category": "",
-   "summary": "",
-   "also": [],
-   "first_seen": "2026-11-22"
-  },
-  {
-   "id": "oca:bank-of-america-efta-dispute-denial-class-action-settlement",
-   "source": "OpenClassActions",
-   "title": "Bank of America $2M Debit Card & ATM Dispute Settlement",
-   "url": "https://openclassactions.com/settlements/bank-of-america-efta-dispute-denial-class-action-settlement.php",
-   "claim_url": "https://www.eftabankingsettlement.com/submit-claim",
-   "deadline": "2026-12-11",
-   "deadline_text": "December 11, 2026",
-   "opt_out": false,
-   "proof": "notice_id",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": null,
-   "payout_text": "",
-   "proof_text": "ID/code from notice required",
-   "region": "",
-   "category": "",
-   "summary": "Bank of America agreed to a $2 million class action settlement to resolve claims it violated the Electronic Fund Transfer Act (EFTA) by denying claims for unauthorized electronic fund transfers. The Bank of America settlement benefits consumers who submitted a dispute or claim to Bank of America for an unauthorized electronic fund transfer related to a debit card or ATM transaction and Bank of America denied that cla",
-   "also": [
-    {
-     "source": "Top Class Actions",
-     "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2m-bank-of-america-efta-violation-class-action-settlement/"
-    }
-   ],
-   "first_seen": "2026-10-29"
-  },
-  {
-   "id": "oca:brighthouse-life-insurance-universal-life-class-action-settlement",
-   "source": "OpenClassActions",
-   "title": "Brighthouse Life Insurance $9.25M Settlement \u2014 Automatic Payments",
-   "url": "https://openclassactions.com/settlements/brighthouse-life-insurance-universal-life-class-action-settlement.php",
-   "claim_url": null,
-   "deadline": "2026-12-11",
-   "deadline_text": "December 11, 2026 (Opt-Out)",
-   "opt_out": true,
-   "proof": "automatic",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": null,
-   "payout_text": "Automatic Payments",
-   "proof_text": "Automatic payment \u2014 no claim form",
-   "region": "",
-   "category": "",
-   "summary": "Brighthouse Life Insurance Co. agreed to a $9.25 million class action settlement to resolve claims it failed to reduce the cost of insurance (COI) rates despite improved mortality expectations and reduced expenses. The Brighthouse Insurance settlement benefits current and former owners of universal life insurance policies with product codes ULX or ULXP and the following policy numbers: TUL91, TUL, ULX, TUL85, ULXP, T",
-   "also": [
-    {
-     "source": "Top Class Actions",
-     "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/9-25m-brighthouse-life-insurance-breach-of-contract-class-action-settlement/"
-    }
-   ],
-   "first_seen": "2026-10-23"
-  },
-  {
-   "id": "oca:ebara-technologies-california-wage-paga-class-action-settlement",
-   "source": "OpenClassActions",
-   "title": "Ebara Technologies $1.2M California Wage Settlement \u2014 Automatic",
-   "url": "https://openclassactions.com/settlements/paga/ebara-technologies-california-wage-paga-class-action-settlement.php",
-   "claim_url": null,
-   "deadline": "2026-12-11",
-   "deadline_text": "December 11, 2026 (Opt-Out)",
-   "opt_out": true,
-   "proof": "automatic",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": null,
-   "payout_text": "Automatic",
-   "proof_text": "Automatic payment \u2014 no claim form \u00b7 California hourly employees",
-   "region": "",
-   "category": "paga",
-   "summary": "",
-   "also": [],
-   "first_seen": "2026-10-29"
-  },
-  {
-   "id": "oca:groundlight-washington-job-postings-class-action-settlement",
-   "source": "OpenClassActions",
-   "title": "Groundlight $460,000 Washington Job Postings Settlement \u2014 Est. $207, Automatic Payment",
-   "url": "https://openclassactions.com/settlements/wage-and-hours/groundlight-washington-job-postings-class-action-settlement.php",
-   "claim_url": null,
-   "deadline": "2026-12-11",
-   "deadline_text": "December 11, 2026 (Opt-Out)",
-   "opt_out": true,
-   "proof": "automatic",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": 207.0,
-   "payout_text": "Est. $207, Automatic Payment",
-   "proof_text": "Automatic payment \u2014 no claim form \u00b7 WA residents",
-   "region": "WA residents",
-   "category": "wage and hours",
-   "summary": "",
-   "also": [],
-   "first_seen": "2026-11-03"
-  },
   {
    "id": "oca:becton-dickinson-sec-fair-fund",
    "source": "OpenClassActions",
@@ -182,7 +67,7 @@
    "no_proof_amount": null,
    "payout_max": 229.33,
    "payout_text": "$229.33 per share; class members may receive multiple shares",
-   "proof_text": "Proof of purchase: N/A",
+   "proof_text": "",
    "region": "",
    "category": "",
    "summary": "Zumba has agreed to a $2.7 million class action settlement to resolve claims it violated the federal Video Privacy Protection Act (VPPA) by sharing purchase information with third parties. The Zumba class action settlement benefits individuals who purchased the ZB1 OD version from the Zumba website between Oct. 22, 2022, and Oct. 22, 2024, and whose first and last names appeared on order confirmation pages shared wit",
@@ -5100,7 +4985,7 @@
    "source": "OpenClassActions",
    "title": "$74M Amgen Securities Settlement (AMGN)",
    "url": "https://openclassactions.com/settlements/securities/amgen-securities-class-action-settlement.php",
-   "claim_url": null,
+   "claim_url": "https://veritaconnect.com/AmgenSecuritiesSettlement/FileClaim/Instructions",
    "deadline": "2027-02-09",
    "deadline_text": "February 9, 2027",
    "opt_out": false,
@@ -5112,8 +4997,13 @@
    "proof_text": "Documentation required",
    "region": "",
    "category": "securities",
-   "summary": "",
-   "also": [],
+   "summary": "Amgen has agreed to a $74 million class action settlement to resolve claims it concealed potential tax liabilities and made misleading statements about them. The Amgen securities settlement benefits individuals who purchased or otherwise acquired Amgen common stock between July 29, 2020, and April 27, 2022, and were damaged as a result. Plaintiffs claim Amgen and two executives concealed the amounts of back taxes and",
+   "also": [
+    {
+     "source": "Top Class Actions",
+     "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/74m-amgen-securities-class-action-settlement/"
+    }
+   ],
    "first_seen": "2026-11-22"
   },
   {
@@ -5267,6 +5157,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-10-16"
+  },
+  {
+   "id": "oca:baltimore-medical-system-data-breach-settlement",
+   "source": "OpenClassActions",
+   "title": "Baltimore Medical System Data Breach Settlement \u2014 Up to $2,000 Plus Medical Monitoring",
+   "url": "https://openclassactions.com/settlements/data-breaches/baltimore-medical-system-data-breach-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-02-11",
+   "deadline_text": "February 11, 2027",
+   "opt_out": false,
+   "proof": "notice_id",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 2000.0,
+   "payout_text": "Up to $2,000 Plus Medical Monitoring",
+   "proof_text": "Documentation required (online form requires the Class Member ID from the notice; receipts or statements for documented losses) \u00b7 In re Baltimore Medical System, Inc. Data Breach Litigation, Circuit Court for Baltimore County, Md. No. C-03-CV-25-004557 \u00b7 people notified their information may have been impacted in the September 2025 cyberattack (about 200,954) \u00b7 up to $2,000 per person in documented fraud or identity theft losses from a $1,000,000 cap, plus one year of Kroll medical data monitoring for all class members \u00b7 final approval hearing February 26, 2027",
+   "region": "",
+   "category": "data breaches",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-12"
   },
   {
    "id": "oca:covenant-health-data-breach-settlement",
@@ -5757,6 +5668,27 @@
    "first_seen": "2000-01-01"
   },
   {
+   "id": "tca:309-5m-amazon-return-policy-class-action-settlement",
+   "source": "Top Class Actions",
+   "title": "$309.5M Amazon return policy class action settlement",
+   "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/309-5m-amazon-return-policy-class-action-settlement/",
+   "claim_url": "https://www.returnsettlement.com/submit-claim",
+   "deadline": "2027-03-09",
+   "deadline_text": "03/09/2027",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Proof of purchase: None required for Subclass A. Subclass B should provide supporting documentation.",
+   "region": "",
+   "category": "",
+   "summary": "Settlement closed \u2014 deadline extension requested Although the original claim deadline for this settlement has passed, the parties have asked the court to extend the deadline. While a decision is pending, the settlement administrator is continuing to accept claims. However, if the extension is not granted, claims submitted after the original deadline will not be honored. (Photo Credit: Kmpzzz/Shutterstock) Amazon agre",
+   "also": [],
+   "first_seen": "2026-12-12"
+  },
+  {
    "id": "oca:bcny-business-council-new-york-data-breach-settlement",
    "source": "OpenClassActions",
    "title": "Business Council of New York State Data Breach Settlement \u2014 $40 or Up to $5,000",
@@ -5818,6 +5750,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-11-19"
+  },
+  {
+   "id": "oca:tofurky-protein-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Tofurky $4.6M Protein Settlement \u2014 Up to $15 With No Receipt",
+   "url": "https://openclassactions.com/settlements/false-advertising/tofurky-protein-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-03-12",
+   "deadline_text": "March 12, 2027",
+   "opt_out": false,
+   "proof": "none",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 15.0,
+   "payout_text": "Up to $15 With No Receipt",
+   "proof_text": "No proof required for up to 15 products \u00b7 Pakier v. Turtle Island Foods, Inc., San Bernardino County Super. Ct. No. CIVSB2529226 \u00b7 U.S. buyers of Tofurky products with a front-label protein claim between January 1, 2020 and November 12, 2026 \u00b7 $1 per product, up to $15 without proof or $50 with proof of purchase, pro rata, from a $4.6M fund \u00b7 final approval hearing June 17, 2027",
+   "region": "",
+   "category": "false advertising",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-12"
   },
   {
    "id": "oca:tenet-healthcare-pixel-tracking-class-action-settlement",
@@ -8990,6 +8943,27 @@
    "first_seen": "2026-12-04"
   },
   {
+   "id": "oca:servicelink-california-wage-paga-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "ServiceLink $1.26M California Wage & PAGA Settlement \u2014 Paid Automatically",
+   "url": "https://openclassactions.com/settlements/paga/servicelink-california-wage-paga-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "No claim form required",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Paid Automatically",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 CA non-exempt hourly ServiceLink employees, Sep 19 2020 \u2013 Nov 26 2025 \u00b7 final approval hearing December 14, 2026",
+   "region": "",
+   "category": "paga",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-12"
+  },
+  {
    "id": "oca:sharper-image-tabletop-fire-pit-recall",
    "source": "OpenClassActions",
    "title": "Sharper Image Fire Pit Recall \u2014 Full Refund",
@@ -9156,6 +9130,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-11-26"
+  },
+  {
+   "id": "oca:transamerica-handorf-cost-of-insurance-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Transamerica $57M Universal Life COI Settlement \u2014 $200 Minimum, Automatic",
+   "url": "https://openclassactions.com/settlements/transamerica-handorf-cost-of-insurance-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "No claim form required",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 200.0,
+   "payout_text": "$200 Minimum, Automatic",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 owners and former owners of Transamerica universal life policies that received the 2022/23 MDR increase letters, Nov 1 2021 onward \u00b7 final approval hearing was September 28, 2026; ruling not yet posted",
+   "region": "",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-12"
   },
   {
    "id": "oca:trinity-operating-oklahoma-royalty-interest-class-action-settlement",
