@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T09:44:25+00:00",
+ "updated": "2026-12-13T04:39:17+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 464
+   "count": 471
   },
   "Top Class Actions": {
    "ok": true,
@@ -3791,6 +3791,27 @@
    "first_seen": "2026-10-22"
   },
   {
+   "id": "oca:surge-labs-dataannotation-california-wage-paga-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "DataAnnotation $6.45M California Worker Settlement",
+   "url": "https://openclassactions.com/settlements/paga/surge-labs-dataannotation-california-wage-paga-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-01-23",
+   "deadline_text": "January 23, 2027 (Opt-Out)",
+   "opt_out": true,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 Cavalier v. Surge Labs, S.F. Super. Ct. CGC-25-625502 \u00b7 hearing Mar 5, 2027 \u00b7 Simpluris",
+   "region": "",
+   "category": "paga",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-13"
+  },
+  {
    "id": "oca:weee-dc-attorney-general-delivery-driver-misclassification-settlement",
    "source": "OpenClassActions",
    "title": "Weee! DC Driver Misclassification Settlement \u2014 Share of $47,500",
@@ -4231,6 +4252,27 @@
    "first_seen": "2026-12-05"
   },
   {
+   "id": "oca:mosquito-squad-tcpa-prerecorded-voicemail-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Mosquito Squad $765K Voicemail TCPA Settlement \u2014 An Estimated $300 or More",
+   "url": "https://openclassactions.com/settlements/tcpa/mosquito-squad-tcpa-prerecorded-voicemail-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-01-27",
+   "deadline_text": "January 27, 2027",
+   "opt_out": false,
+   "proof": "notice_id",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 300.0,
+   "payout_text": "An Estimated $300 or More",
+   "proof_text": "ID/code from notice required \u00b7 Class Identification Number from the notice to file online \u00b7 equal pro rata shares of $765,000, capped at $3,000; counsel estimates $300+ \u00b7 Lenorowitz v. Mosquito Squad, D. Conn. 3:20-cv-01922 \u00b7 Kroll",
+   "region": "",
+   "category": "tcpa",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-13"
+  },
+  {
    "id": "oca:pohns-pediatric-ent-data-breach-settlement",
    "source": "OpenClassActions",
    "title": "POHNS Pediatric ENT Data Breach Settlement \u2014 $25 or Up to $2,000",
@@ -4250,6 +4292,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-11-12"
+  },
+  {
+   "id": "oca:jennmar-virginia-wage-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Jennmar $3M Virginia Wage Settlement \u2014 Automatic Payment",
+   "url": "https://openclassactions.com/settlements/wage-and-hours/jennmar-virginia-wage-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-01-28",
+   "deadline_text": "checks expire Jan. 28, 2027",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Automatic Payment",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 $3M non-reversionary fund, W.D. Va. No. 1:21-cv-00015 (Stacy v. Jennmar Corporation of Virginia, Inc.) \u00b7 non-exempt hourly employees in Virginia (wage class Apr 12, 2018\u2013Feb 10, 2026; contract class from Apr 12, 2016) plus FLSA opt-ins \u00b7 778 class members, $1.71M net, est. $2,190 average \u00b7 final approval granted Aug 26, 2026",
+   "region": "",
+   "category": "wage and hours",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-13"
   },
   {
    "id": "oca:lakeside-pediatric-data-breach-settlement",
@@ -7216,6 +7279,27 @@
    "first_seen": "2026-11-06"
   },
   {
+   "id": "oca:attractive-gems-jewelers-california-credit-line-settlement",
+   "source": "OpenClassActions",
+   "title": "Attractive Gems Jewelers $500K California Credit Line Settlement",
+   "url": "https://openclassactions.com/settlements/consumer-protection/attractive-gems-jewelers-california-credit-line-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "none announced",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "No claim form announced \u00b7 $500K CA Attorney General + San Diego DA settlement ($400K restitution, $100K penalties), San Diego Super. Ct. No. 25CU035651C (People v. A G Jeweler Corp.) \u00b7 buyers of the $10,000 store credit line (18,600+ per complaint) \u00b7 pro rata, about $21 each before costs (OCA arithmetic) \u00b7 administrator Verita Global",
+   "region": "",
+   "category": "consumer protection",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-13"
+  },
+  {
    "id": "oca:baby-brezza-superfast-sterilizer-dryer-recall",
    "source": "OpenClassActions",
    "title": "Baby Brezza Sterilizer Dryer Recall \u2014 29,000 Units, Free Replacement",
@@ -7807,6 +7891,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2000-01-01"
+  },
+  {
+   "id": "oca:edward-jones-gender-pay-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Edward Jones $22.75M Gender Pay Settlement \u2014 Automatic Payment",
+   "url": "https://openclassactions.com/settlements/employment-law/edward-jones-gender-pay-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "No Claim Form (Automatic Payment)",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Automatic Payment",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 $22.75M non-reversionary fund, N.D. Ill. No. 1:22-cv-04706 (Zigler v. Edward D. Jones & Co.) \u00b7 women in U.S. home office grade 7\u201315 roles, Aug. 18, 2021\u2013Sept. 30, 2026 (about 5,100) \u00b7 $200 minimum, est. $2,700+ average \u00b7 opt out or object within 60 days of notice mailing \u00b7 final approval hearing Apr 7, 2027",
+   "region": "",
+   "category": "employment law",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-13"
   },
   {
    "id": "oca:fashion-nova-discounted-price-voucher-settlement",
@@ -8941,6 +9046,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "oca:select-portfolio-servicing-california-attorney-general-settlement",
+   "source": "OpenClassActions",
+   "title": "Select Portfolio Servicing $4.6M California Mortgage Settlement \u2014 Automatic Payment",
+   "url": "https://openclassactions.com/settlements/real-estate/select-portfolio-servicing-california-attorney-general-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "No Claim Form (Automatic Payment)",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Automatic Payment",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 $4.6M CA Attorney General settlement ($3M restitution, $1.6M penalties), L.A. Super. Ct. No. 26STCV18210 (People v. Select Portfolio Servicing, Inc.) \u00b7 borrowers identified by the AG: current and denied home retention after COVID forbearance, delayed loss mitigation applications, or certain ineligibility notices \u00b7 amount per borrower not announced \u00b7 administrator Verita Global",
+   "region": "",
+   "category": "real estate",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-13"
   },
   {
    "id": "oca:servicelink-california-wage-paga-class-action-settlement",
