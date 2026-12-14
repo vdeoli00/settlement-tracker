@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-13T21:55:28+00:00",
+ "updated": "2026-12-14T14:28:33+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 472
+   "count": 478
   },
   "Top Class Actions": {
    "ok": true,
@@ -11,27 +11,6 @@
   }
  },
  "items": [
-  {
-   "id": "oca:becton-dickinson-sec-fair-fund",
-   "source": "OpenClassActions",
-   "title": "Becton Dickinson $175M SEC Fair Fund (BDX)",
-   "url": "https://openclassactions.com/settlements/securities/becton-dickinson-sec-fair-fund.php",
-   "claim_url": null,
-   "deadline": "2026-12-13",
-   "deadline_text": "December 13, 2026",
-   "opt_out": false,
-   "proof": "docs",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": null,
-   "payout_text": "",
-   "proof_text": "Documentation required",
-   "region": "",
-   "category": "securities",
-   "summary": "",
-   "also": [],
-   "first_seen": "2000-01-01"
-  },
   {
    "id": "oca:cbot-wheat-futures-class-action-settlement",
    "source": "OpenClassActions",
@@ -2411,6 +2390,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-12-09"
+  },
+  {
+   "id": "oca:pacific-parks-landscaping-california-wage-paga-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Pacific Parks Landscaping $630K Wage & PAGA Settlement \u2014 Automatic Payment",
+   "url": "https://openclassactions.com/settlements/paga/pacific-parks-landscaping-california-wage-paga-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-01-06",
+   "deadline_text": "January 6, 2027 (Opt-Out)",
+   "opt_out": true,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Automatic Payment",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 Alarcon v. Pacific Parks Landscaping, Placer Super. Ct. S-CV-0052647 \u00b7 CA non-exempt hourly employees, Apr 16, 2020 \u2013 Jan 30, 2026 \u00b7 final approval hearing Feb 5, 2027",
+   "region": "",
+   "category": "paga",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-14"
   },
   {
    "id": "oca:wilcac-life-insurance-lapse-notice-class-action-settlement",
@@ -5180,6 +5180,27 @@
    "first_seen": "2026-11-13"
   },
   {
+   "id": "oca:fried-frank-data-breach-settlement",
+   "source": "OpenClassActions",
+   "title": "Fried Frank Data Breach Settlement \u2014 Cash or Up to $2,500",
+   "url": "https://openclassactions.com/settlements/data-breaches/fried-frank-data-breach-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-02-10",
+   "deadline_text": "February 10, 2027",
+   "opt_out": false,
+   "proof": "notice_id",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 2500.0,
+   "payout_text": "Cash or Up to $2,500",
+   "proof_text": "ID/code from notice required",
+   "region": "",
+   "category": "data breaches",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-14"
+  },
+  {
    "id": "oca:north-memorial-health-pixel-privacy-settlement",
    "source": "OpenClassActions",
    "title": "North Memorial Health Pixel Privacy Settlement \u2014 $21 for MyChart Users",
@@ -5584,6 +5605,27 @@
    "first_seen": "2026-11-28"
   },
   {
+   "id": "oca:wear-howell-data-breach-settlement",
+   "source": "OpenClassActions",
+   "title": "Wear Howell Data Breach Settlement \u2014 $50 or Up to $4,000",
+   "url": "https://openclassactions.com/settlements/data-breaches/wear-howell-data-breach-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-02-24",
+   "deadline_text": "February 24, 2027",
+   "opt_out": false,
+   "proof": "notice_id",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 4000.0,
+   "payout_text": "$50 or Up to $4,000",
+   "proof_text": "ID/code from notice required",
+   "region": "",
+   "category": "data breaches",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-14"
+  },
+  {
    "id": "oca:elanco-advantix-pet-flea-tick-antitrust-settlement-news",
    "source": "OpenClassActions",
    "title": "Petco, PetSmart & Chewy Flea & Tick Settlement (Elanco $9.275M) \u2014 $10 per K9 Advantix or Advantage Purchase",
@@ -5708,6 +5750,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-11-07"
+  },
+  {
+   "id": "oca:community-counseling-bristol-county-data-breach-settlement",
+   "source": "OpenClassActions",
+   "title": "Community Counseling of Bristol County Data Breach Settlement \u2014 $45 or Up to $3,750",
+   "url": "https://openclassactions.com/settlements/data-breaches/community-counseling-bristol-county-data-breach-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-03-03",
+   "deadline_text": "March 3, 2027",
+   "opt_out": false,
+   "proof": "notice_id",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 3750.0,
+   "payout_text": "$45 or Up to $3,750",
+   "proof_text": "ID/code from notice required",
+   "region": "",
+   "category": "data breaches",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-14"
   },
   {
    "id": "oca:generic-drugs-state-ag-consumer-settlement",
@@ -5902,6 +5965,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "oca:liberty-mutual-safeco-texas-depreciation-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Liberty Mutual & Safeco Texas Depreciation Settlement \u2014 51.5% Back Plus Interest",
+   "url": "https://openclassactions.com/settlements/liberty-mutual-safeco-texas-depreciation-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-03-17",
+   "deadline_text": "March 17, 2027",
+   "opt_out": false,
+   "proof": "notice_id",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "51.5% Back Plus Interest",
+   "proof_text": "ID/code from notice required \u00b7 TX residents",
+   "region": "TX residents",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-14"
   },
   {
    "id": "oca:meridian-security-texas-depreciation-class-action-settlement",
@@ -6345,6 +6429,27 @@
    "first_seen": "2026-11-22"
   },
   {
+   "id": "oca:gkn-aerospace-garden-grove-evacuation-claims-program",
+   "source": "OpenClassActions",
+   "title": "GKN Garden Grove Evacuation Claims Program \u2014 Up to $100M",
+   "url": "https://openclassactions.com/news/gkn-aerospace-garden-grove-evacuation-claims-program.php",
+   "claim_url": null,
+   "deadline": "2027-04-19",
+   "deadline_text": "Apr 19, 2027 (or until $100M approved)",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Up to $100M",
+   "proof_text": "proof required (ID, residency, evacuation) \u00b7 court-approved program under OC DA civil judgment \u00b7 $500 flat per household; lodging, meals, lost wages, business losses \u00b7 CA (Garden Grove evacuation zone)",
+   "region": "",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-14"
+  },
+  {
    "id": "oca:tec-power-grout-hb-fuller-class-action-settlement",
    "source": "OpenClassActions",
    "title": "TEC Power Grout $75M Settlement \u2014 39% of Repair Costs or a Bag Refund",
@@ -6621,6 +6726,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2000-01-01"
+  },
+  {
+   "id": "oca:hc-concrete-workers-compensation-deduction-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "HC Concrete $1.2M Workers\u2019 Comp Deduction Settlement",
+   "url": "https://openclassactions.com/settlements/wage-and-hours/hc-concrete-workers-compensation-deduction-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-10-01",
+   "deadline_text": "October 1, 2027",
+   "opt_out": false,
+   "proof": "none",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "No proof required",
+   "region": "",
+   "category": "wage and hours",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-14"
   },
   {
    "id": "oca:providence-homeowners-association-housing-voucher-settlement",
