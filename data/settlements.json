@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-17T13:25:27+00:00",
+ "updated": "2026-12-17T22:14:21+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 513
+   "count": 514
   },
   "Top Class Actions": {
    "ok": true,
-   "count": 75
+   "count": 77
   }
  },
  "items": [
@@ -4279,6 +4279,27 @@
    "first_seen": "2026-11-02"
   },
   {
+   "id": "tca:10m-spokeo-personal-data-class-action-settlement",
+   "source": "Top Class Actions",
+   "title": "$10M Spokeo personal data class action settlement",
+   "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/10m-spokeo-personal-data-class-action-settlement/",
+   "claim_url": "https://www.namesearchclassaction.com/form/claim",
+   "deadline": "2027-02-01",
+   "deadline_text": "02/01/2027",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 748.0,
+   "payout_text": "Alabama, $123 to $184; California, $135 to $202; Illinois, $37 to $56; Indiana, $8 to $12; Louisiana, $8 to $12; Nevada, $10 to $14; Ohio, $499 to $748; South Dakota, $17 to $26; Washington, $22 to $33.",
+   "proof_text": "Proof of purchase: N/A",
+   "region": "AL residents",
+   "category": "",
+   "summary": "Spokeo has agreed to a $10 million class action settlement to resolve claims it used consumers\u2019 names and addresses without their consent in teaser profiles to encourage users to buy subscriptions. The Spokeo settlement benefits residents of Alabama, California, Illinois, Indiana, Louisiana, Nevada, Ohio, South Dakota and Washington whose teaser profiles included their names and home addresses and were viewed before ",
+   "also": [],
+   "first_seen": "2026-12-17"
+  },
+  {
    "id": "oca:bigfork-valley-hospital-data-breach-settlement",
    "source": "OpenClassActions",
    "title": "Bigfork Valley Hospital Data Breach Settlement \u2014 Up to $2,000",
@@ -4833,6 +4854,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-10-17"
+  },
+  {
+   "id": "tca:1-2m-healthcare-billing-company-data-breach-class-action-settlement",
+   "source": "Top Class Actions",
+   "title": "$1.2M healthcare billing company data breach class action settlement",
+   "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-2m-healthcare-billing-company-data-breach-class-action-settlement/",
+   "claim_url": "https://designedreceivablesettlement.com/Login",
+   "deadline": "2027-02-08",
+   "deadline_text": "02/08/2027",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 2700.0,
+   "payout_text": "Up to $2,700",
+   "proof_text": "Proof of purchase: Documentation of out-of-pocket expenses, such as credit card or bank statements, invoices, phone records, photographs and receipts",
+   "region": "",
+   "category": "",
+   "summary": "Designed Receivable Solutions Inc. (DRSI) has agreed to a $1.2 million class action settlement to resolve claims that consumers\u2019 personal information may have been accessible during a 2024 data breach. The DRSI settlement benefits U.S. residents whose personal information was potentially accessible during the data breach on or around Jan. 22, 2024. Plaintiffs say suspicious activity detected on Designed Receivable So",
+   "also": [],
+   "first_seen": "2026-12-17"
   },
   {
    "id": "oca:brpa-nrx-pharmaceuticals-stockholder-class-action-settlement",
@@ -6131,7 +6173,7 @@
    "proof_text": "Proof of purchase: None required for Subclass A. Subclass B should provide supporting documentation.",
    "region": "",
    "category": "",
-   "summary": "Settlement closed \u2014 deadline extension requested Although the original claim deadline for this settlement has passed, the parties have asked the court to extend the deadline. While a decision is pending, the settlement administrator is continuing to accept claims. However, if the extension is not granted, claims submitted after the original deadline will not be honored. (Photo Credit: Kmpzzz/Shutterstock) Amazon agre",
+   "summary": "Settlement closed \u2014 deadline extension requested Although the original claim deadline for this settlement has passed, the parties have asked the court to extend the deadline. While a decision is pending, the settlement administrator is continuing to accept claims. However, if the extension is not granted, claims submitted after the original deadline will not be honored. (Photo Credit: Kmpzzz/Shutterstock) Is the Amaz",
    "also": [],
    "first_seen": "2026-12-12"
   },
@@ -9766,6 +9808,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-12-12"
+  },
+  {
+   "id": "oca:class-action-settlement-deadlines-today-new-class-actions-december-17-2026",
+   "source": "OpenClassActions",
+   "title": "Settlement Deadlines Today & New Class Actions: Dec. 17, 2026",
+   "url": "https://openclassactions.com/news/class-action-settlement-deadlines-today-new-class-actions-december-17-2026.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Daily roundup \u00b7 4 claim deadlines Dec. 17, 2026 (Cardinal Services data breach, Brandt Equities data breach, Service Spot parking reservation fees CA, Marist Brothers Quebec $24.95 million CAD) \u00b7 Exabeam objection deadline \u00b7 new: Kalshi Klear, YouTube Super Chat, Databricks MosaicML, Capital One FLSA, U.S. AutoForce $2M settlement \u00b7 nothing to claim in the new lawsuits",
+   "region": "",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-17"
   },
   {
    "id": "oca:sharper-image-tabletop-fire-pit-recall",
