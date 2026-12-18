@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18T12:59:18+00:00",
+ "updated": "2026-12-18T22:09:42+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 518
+   "count": 527
   },
   "Top Class Actions": {
    "ok": true,
-   "count": 77
+   "count": 78
   }
  },
  "items": [
@@ -1787,6 +1787,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2000-01-01"
+  },
+  {
+   "id": "oca:puffy-california-mattress-pricing-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Puffy Mattress Pricing Settlement \u2014 $110 Cash or Automatic $110 Credit",
+   "url": "https://openclassactions.com/settlements/puffy-california-mattress-pricing-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-01-05",
+   "deadline_text": "January 5, 2027 (cash claims)",
+   "opt_out": false,
+   "proof": "notice_id",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 110.0,
+   "payout_text": "$110 Cash or Automatic $110 Credit",
+   "proof_text": "ID/code from notice required \u00b7 Webb v. Puffy LLC, San Diego Super. Ct. 26CU036340N \u00b7 CA buyers of mattresses advertised at a discount on Puffy.com, July 29, 2021 \u2013 Aug. 28, 2026 \u00b7 $110 per qualifying order \u00b7 $110 Puffy.com credit automatic without a claim \u00b7 final approval hearing Feb. 19, 2027 \u00b7 Angeion Group \u00b7 CA",
+   "region": "",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-18"
   },
   {
    "id": "oca:seatgeek-nevada-ticket-fee-class-action-settlement",
@@ -4545,7 +4566,7 @@
    "source": "OpenClassActions",
    "title": "Quatrro Data Breach Settlement \u2014 Cash Share or Up to $3,000",
    "url": "https://openclassactions.com/settlements/data-breaches/quatrro-data-breach-settlement.php",
-   "claim_url": null,
+   "claim_url": "https://quatrrodatasettlement.com/form/claim",
    "deadline": "2027-02-03",
    "deadline_text": "February 3, 2027",
    "opt_out": false,
@@ -4557,8 +4578,13 @@
    "proof_text": "LoginID and PIN required \u00b7 Kashanian v. Quatrro Business Support Services, N.D. Ga. 1:26-cv-01800-TWT \u00b7 $2.08M fund \u00b7 hearing Feb 5, 2027 \u00b7 Simpluris",
    "region": "",
    "category": "data breaches",
-   "summary": "",
-   "also": [],
+   "summary": "Quatrro Business Support Services Inc. has agreed to a $2.08 million class action settlement to resolve claims it failed to prevent a November 2025 data breach that exposed its clients\u2019 employees\u2019 and vendors\u2019 personal information. The Quatrro settlement benefits living individuals in the United States whose personal information may have been affected by the November 2025 data breach. The class action lawsuit claims ",
+   "also": [
+    {
+     "source": "Top Class Actions",
+     "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2-08m-quatrro-data-breach-class-action-settlement/"
+    }
+   ],
    "first_seen": "2026-11-19"
   },
   {
@@ -6622,6 +6648,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-11-23"
+  },
+  {
+   "id": "oca:core-scientific-securities-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Core Scientific $1.5M Securities Settlement \u2014 About $0.005 a Share",
+   "url": "https://openclassactions.com/settlements/securities/core-scientific-securities-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-04-06",
+   "deadline_text": "April 6, 2027",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 0.005,
+   "payout_text": "About $0.005 a Share",
+   "proof_text": "Documentation required",
+   "region": "",
+   "category": "securities",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-18"
   },
   {
    "id": "oca:iheartmedia-data-breach-settlement",
@@ -9054,6 +9101,27 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "oca:kuat-pivot-v3-hitch-adapter-recall",
+   "source": "OpenClassActions",
+   "title": "Kuat Pivot v3 Hitch Adapter Recall \u2014 Free Replacement",
+   "url": "https://openclassactions.com/recalls/kuat-pivot-v3-hitch-adapter-recall.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "No fixed deadline stated",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Free Replacement",
+   "proof_text": "Photos of the cut rack required, plus serial number or its photo if possible; no proof of purchase \u00b7 Pivot v3 swing-away hitch adapters from batches 2605\u20132627, 3,845 units (NHTSA 26E068)",
+   "region": "",
+   "category": "recall",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "oca:lx-hausys-tn-visa-workers-class-action-settlement",
    "source": "OpenClassActions",
    "title": "LX Hausys TN Visa Worker Settlement \u2014 $2.73M, Est. $6,896 to $17,572",
@@ -9493,6 +9561,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-11-13"
+  },
+  {
+   "id": "oca:gonzalez-pacific-powder-coating-california-wage-paga-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Pacific Powder Coating $218K California Wage & PAGA Settlement \u2014 Automatic Payment",
+   "url": "https://openclassactions.com/settlements/paga/gonzalez-pacific-powder-coating-california-wage-paga-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "none (Automatic Payment; opt-out 45 days after notice)",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Automatic Payment",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 Gonzalez v. Pacific Powder Coating, Inc., Sacramento Super. Ct. 25CV030852 \u00b7 non-exempt hourly employees in California, Dec. 19, 2021 \u2013 Mar. 19, 2026 \u00b7 est. ~$6.62 per workweek (OCA estimate) \u00b7 final approval hearing January 15, 2027 \u00b7 ILYM Group \u00b7 CA residents",
+   "region": "CA residents",
+   "category": "paga",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-18"
   },
   {
    "id": "oca:prestige-financial-services-repossession-class-action-settlement",
