@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:09:42+00:00",
+ "updated": "2026-12-19T05:26:37+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
@@ -11,95 +11,6 @@
   }
  },
  "items": [
-  {
-   "id": "oca:alba-services-new-york-worker-restitution-settlement",
-   "source": "OpenClassActions",
-   "title": "Alba Services NY Worker Restitution \u2014 $1.4M Fund",
-   "url": "https://openclassactions.com/settlements/wage-and-hours/alba-services-new-york-worker-restitution-settlement.php",
-   "claim_url": null,
-   "deadline": "2026-12-18",
-   "deadline_text": "December 18, 2026",
-   "opt_out": false,
-   "proof": "notice_id",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": null,
-   "payout_text": "$1.4M Fund",
-   "proof_text": "ID/code from notice required \u00b7 NY construction and demolition workers injured 2016\u20132024 \u00b7 deadline extended by the NY Attorney General",
-   "region": "",
-   "category": "wage and hours",
-   "summary": "",
-   "also": [],
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "oca:ardent-health-kronos-outage-flsa-wage-settlement",
-   "source": "OpenClassActions",
-   "title": "Ardent Health $2.9M Kronos Outage Wage Settlement",
-   "url": "https://openclassactions.com/settlements/wage-and-hours/ardent-health-kronos-outage-flsa-wage-settlement.php",
-   "claim_url": null,
-   "deadline": "2026-12-18",
-   "deadline_text": "December 18, 2026",
-   "opt_out": false,
-   "proof": "notice_id",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": null,
-   "payout_text": "",
-   "proof_text": "ID/code from notice required",
-   "region": "",
-   "category": "wage and hours",
-   "summary": "",
-   "also": [],
-   "first_seen": "2026-10-17"
-  },
-  {
-   "id": "oca:fairmont-federal-credit-union-data-breach-settlement",
-   "source": "OpenClassActions",
-   "title": "Fairmont Federal Credit Union Data Breach Settlement \u2014 $150 or Up to $7,500",
-   "url": "https://openclassactions.com/settlements/data-breaches/fairmont-federal-credit-union-data-breach-settlement.php",
-   "claim_url": "https://forms.ksacms.com/efiling/fr/tform/ffcudatasettlement_claimform/new?form-version=1",
-   "deadline": "2026-12-18",
-   "deadline_text": "December 18, 2026",
-   "opt_out": false,
-   "proof": "notice_id",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": 7500.0,
-   "payout_text": "$150 or Up to $7,500",
-   "proof_text": "ID/code from notice required",
-   "region": "",
-   "category": "data breaches",
-   "summary": "Fairmont Federal Credit Union agreed to pay more than $1.7 million as part of a class action settlement to resolve claims it failed to prevent a 2023 data breach. The Fairmont Federal Credit Union settlement benefits individuals whose private information was potentially impacted in the Fairmont Federal Credit Union data breach between Sept. 30 and Oct. 18, 2023. According to the class action lawsuit, Fairmont Federal",
-   "also": [
-    {
-     "source": "Top Class Actions",
-     "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-78m-fairmont-federal-credit-union-data-breach-class-action-settlement/"
-    }
-   ],
-   "first_seen": "2026-10-24"
-  },
-  {
-   "id": "oca:the-shade-store-washington-job-postings-class-action-settlement",
-   "source": "OpenClassActions",
-   "title": "The Shade Store Washington Job Postings Settlement \u2014 Est. $1,572.99",
-   "url": "https://openclassactions.com/settlements/wage-and-hours/the-shade-store-washington-job-postings-class-action-settlement.php",
-   "claim_url": null,
-   "deadline": "2026-12-18",
-   "deadline_text": "December 18, 2026",
-   "opt_out": false,
-   "proof": "notice_id",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": 1572.99,
-   "payout_text": "Est. $1,572.99",
-   "proof_text": "ID/code from notice required \u00b7 WA job applicants",
-   "region": "WA job applicants",
-   "category": "wage and hours",
-   "summary": "",
-   "also": [],
-   "first_seen": "2026-11-06"
-  },
   {
    "id": "oca:clay-county-public-health-data-breach",
    "source": "OpenClassActions",
