@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-19T05:26:37+00:00",
+ "updated": "2026-12-19T12:29:26+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 527
+   "count": 529
   },
   "Top Class Actions": {
    "ok": true,
-   "count": 78
+   "count": 77
   }
  },
  "items": [
@@ -4625,6 +4625,27 @@
    "first_seen": "2026-11-18"
   },
   {
+   "id": "oca:glorias-restaurant-server-flsa-settlement",
+   "source": "OpenClassActions",
+   "title": "Gloria's Restaurant $6M Server Wage Settlement \u2014 $1,000 Minimum",
+   "url": "https://openclassactions.com/settlements/wage-and-hours/glorias-restaurant-server-flsa-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-02-05",
+   "deadline_text": "February 5, 2027",
+   "opt_out": false,
+   "proof": "notice_id",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 1000.0,
+   "payout_text": "$1,000 Minimum",
+   "proof_text": "ID/code from notice required \u00b7 Texas residents \u00b7 Garcia v. Fuentes Restaurant Management Services, Inc. d/b/a Gloria's Restaurant, N.D. Tex. 3:23-cv-01585-K-BT \u00b7 servers at Gloria's Texas locations paid a direct cash wage under $7.25/hr, July 14, 2020 \u2013 Dec. 31, 2023 \u00b7 FLSA opt-in; at least $1,000, more by hours \u00b7 approved Nov. 9, 2026 \u00b7 Atticus Administration",
+   "region": "Texas residents",
+   "category": "wage and hours",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": "oca:merakey-allos-california-wage-paga-class-action-settlement",
    "source": "OpenClassActions",
    "title": "Merakey Allos $900K California Wage & PAGA Settlement \u2014 Automatic Payment",
@@ -5924,6 +5945,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-12-14"
+  },
+  {
+   "id": "oca:capital-one-cash-advance-fee-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Capital One $18.5M Cash Advance Fee Settlement",
+   "url": "https://openclassactions.com/settlements/capital-one-cash-advance-fee-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-03-04",
+   "deadline_text": "March 4, 2027",
+   "opt_out": false,
+   "proof": "notice_id",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "ID/code from notice required \u00b7 Hoard et al. v. Capital One, N.A., S.D. Cal. 3:24-cv-01133-JLS-VET \u00b7 Capital One credit card holders charged a cash advance fee on a non-ATM transaction (P2P apps, bill pay, crypto, Apple Pay, tax or bail payments and similar) May 23, 2019 \u2013 Nov. 19, 2026 \u00b7 dollar value of those fees, adjusted pro rata \u00b7 final approval hearing May 6, 2027 \u00b7 Epiq",
+   "region": "",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-19"
   },
   {
    "id": "oca:dovenmuehle-mortgage-california-phone-payment-fee-settlement",
@@ -7747,6 +7789,27 @@
    "first_seen": "2000-01-01"
   },
   {
+   "id": "oca:amazon-prime-dc-delivery-exclusion-settlement",
+   "source": "OpenClassActions",
+   "title": "Amazon Prime D.C. Delivery Settlement \u2014 Refunds for ZIP Codes 20019, 20020",
+   "url": "https://openclassactions.com/settlements/amazon-prime-dc-delivery-exclusion-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "No claim form required",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Refunds for ZIP Codes 20019, 20020",
+   "proof_text": "Automatic payment from Amazon's records \u00b7 paid Prime members with a default delivery address in D.C. ZIP codes 20019 or 20020, June 9, 2022\u2013April 5, 2026 \u00b7 optional payment-method choice by May 20, 2027",
+   "region": "",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": "oca:anadarko-securities-class-action-settlement",
    "source": "OpenClassActions",
    "title": "Anadarko $114.5M Securities Settlement (APC)",
@@ -9327,6 +9390,27 @@
    "first_seen": "2000-01-01"
   },
   {
+   "id": "oca:class-action-settlement-deadlines-today-new-class-actions-december-19-2026",
+   "source": "OpenClassActions",
+   "title": "New Settlements and Deadlines: Dec. 19, 2026",
+   "url": "https://openclassactions.com/news/class-action-settlement-deadlines-today-new-class-actions-december-19-2026.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Daily roundup \u00b7 3 new automatic-payment settlements (Amazon Prime D.C. $8.25M, State Farm Series 8200 $2.5M, Vayan Group BIPA) \u00b7 2 claim deadlines Sun Dec 20 (Clay County, The Container Store) \u00b7 11 Mon Dec 21 incl. $250M Apple Intelligence",
+   "region": "",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": "oca:ocoopa-rechargeable-hand-warmer-recall",
    "source": "OpenClassActions",
    "title": "OCOOPA Hand Warmer Recall \u2014 1.5 Million Units, Full Refund",
@@ -9957,6 +10041,27 @@
    "first_seen": "2000-01-01"
   },
   {
+   "id": "oca:state-farm-series-8200-life-insurance-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "State Farm $2.5M Series 8200 Life Insurance Settlement \u2014 Automatic Payment",
+   "url": "https://openclassactions.com/settlements/state-farm-series-8200-life-insurance-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "No claim form required",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Automatic Payment",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 owners of State Farm Series 8200 universal life policies in force March 7, 2026 \u00b7 opt-out/objection deadline January 8, 2027 \u00b7 final approval hearing February 25, 2027",
+   "region": "",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": "oca:tandem-diabetes-care-wage-overtime-settlement",
    "source": "OpenClassActions",
    "title": "Tandem Diabetes Care $1.5M Wage Settlement \u2014 Automatic Payment",
@@ -10081,6 +10186,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-11-22"
+  },
+  {
+   "id": "oca:vayan-group-bipa-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Vayan Group BIPA Settlement \u2014 About $194, Paid Automatically",
+   "url": "https://openclassactions.com/settlements/privacy/vayan-group-bipa-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "No claim form required",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 194.0,
+   "payout_text": "About $194, Paid Automatically",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 IL residents \u00b7 opt-out deadline passed December 7, 2026 \u00b7 final approval hearing December 21, 2026",
+   "region": "IL residents",
+   "category": "privacy",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-19"
   },
   {
    "id": "oca:vevor-bmx-bicycle-chain-guard-recall",
