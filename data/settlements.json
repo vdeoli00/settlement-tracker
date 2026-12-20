@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20T05:16:37+00:00",
+ "updated": "2026-12-20T12:36:00+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 529
+   "count": 533
   },
   "Top Class Actions": {
    "ok": true,
@@ -136,6 +136,27 @@
    "summary": "Educational Computer Systems Inc. (ECSI) has agreed to a $6.5 million class action settlement to resolve claims it failed to protect consumers from a data breach. The Educational Computer Systems settlement benefits individuals whose personal information was potentially accessed in the ECSI data breach between Oct. 29, 2023, and Feb. 12, 2024. According to the data breach class action lawsuit, ECSI failed to protect ",
    "also": [],
    "first_seen": "2026-10-13"
+  },
+  {
+   "id": "oca:american-bankers-insurance-depreciation-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "American Bankers Insurance Depreciation Settlement \u2014 100% Back Plus Interest",
+   "url": "https://openclassactions.com/settlements/american-bankers-insurance-depreciation-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2026-12-21",
+   "deadline_text": "December 21, 2026",
+   "opt_out": false,
+   "proof": "notice_id",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "100% Back Plus Interest",
+   "proof_text": "ID/code from notice required \u00b7 AZ, CA, IL, KY, MS, MO, OH, TN and WA property claims",
+   "region": "",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-20"
   },
   {
    "id": "oca:asure-software-bipa-class-action-settlement",
@@ -466,6 +487,27 @@
     }
    ],
    "first_seen": "2026-10-20"
+  },
+  {
+   "id": "oca:koalafi-michigan-lease-to-own-attorney-general-settlement",
+   "source": "OpenClassActions",
+   "title": "Koalafi Michigan $3.25M Lease-to-Own Settlement",
+   "url": "https://openclassactions.com/settlements/koalafi-michigan-lease-to-own-attorney-general-settlement.php",
+   "claim_url": null,
+   "deadline": "2026-12-22",
+   "deadline_text": "December 22, 2026",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Name checked against eligible list \u00b7 Michigan residents with Koalafi lease-to-own agreements, Nov. 1, 2019\u2013May 13, 2026",
+   "region": "Michigan residents with Koalafi lease-to-own agreements, Nov. 1, 2019\u2013May 13, 2026",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-20"
   },
   {
    "id": "oca:nevro-corp-data-breach-settlement",
@@ -6052,6 +6094,27 @@
    "first_seen": "2026-12-12"
   },
   {
+   "id": "oca:new-amazon-returns-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Amazon $309.5M Returns Class Action Settlement \u2014 Missing, Late & Reversed Refunds",
+   "url": "https://openclassactions.com/settlements/new-amazon-returns-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-03-09",
+   "deadline_text": "March 9, 2027 (extended from Dec. 1, 2026 by court order)",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Missing, Late & Reversed Refunds",
+   "proof_text": "Automatic payment \u2014 no claim form for Subclass A; Subclass B files with the Notice ID from its notice",
+   "region": "",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-20"
+  },
+  {
    "id": "oca:bcny-business-council-new-york-data-breach-settlement",
    "source": "OpenClassActions",
    "title": "Business Council of New York State Data Breach Settlement \u2014 $40 or Up to $5,000",
@@ -6391,6 +6454,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "oca:plastic-surgery-center-data-breach-settlement",
+   "source": "OpenClassActions",
+   "title": "Plastic Surgery Center Data Breach Settlement \u2014 $50 Cash or Up to $2,500",
+   "url": "https://openclassactions.com/settlements/data-breaches/plastic-surgery-center-data-breach-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-03-25",
+   "deadline_text": "March 25, 2027",
+   "opt_out": false,
+   "proof": "notice_id",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 2500.0,
+   "payout_text": "$50 Cash or Up to $2,500",
+   "proof_text": "ID/code from notice required \u00b7 Unique ID and PIN from the notice to file online \u00b7 O\u2019Donnell, et al. v. The Plastic Surgery Center, P.A., Superior Court of New Jersey, Law Division, Monmouth County, No. MON-L-1651-25 \u00b7 living U.S. residents sent notice that their information may have been involved in the November 4, 2024 data incident \u00b7 $50 alternate cash (no documents) or up to $2,500 documented losses, plus 2 years of CyEx Medical Shield Complete \u00b7 claims-made, no fund cap \u00b7 Epiq \u00b7 final approval hearing April 9, 2027",
+   "region": "living U.S. residents sent notice that their information may have been involved in the November 4, 2024 data incident",
+   "category": "data breaches",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-20"
   },
   {
    "id": "tca:39m-merrill-edge-retirement-cash-sweep-accounts-class-action-settlement",
