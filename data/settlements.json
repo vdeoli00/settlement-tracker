@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-22T00:47:33+00:00",
+ "updated": "2026-12-22T14:19:26+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 582
+   "count": 576
   },
   "Top Class Actions": {
    "ok": true,
-   "count": 80
+   "count": 74
   }
  },
  "items": [
@@ -403,6 +403,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-12-21"
+  },
+  {
+   "id": "oca:frausto-arch-telecom-california-wage-paga-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Arch Telecom $875K California Wage & PAGA Settlement",
+   "url": "https://openclassactions.com/settlements/paga/frausto-arch-telecom-california-wage-paga-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2026-12-28",
+   "deadline_text": "opt-out/objection Dec 28, 2026",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 Frausto v. Arch Telecom, Los Angeles Super. Ct. 22PSCV00477 \u00b7 non-exempt hourly employees in California since Aug 23, 2019 \u00b7 est. ~$5.95/workweek \u00b7 final approval hearing not yet confirmed \u00b7 ILYM Group \u00b7 CA residents",
+   "region": "CA residents",
+   "category": "paga",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "oca:arizona-labor-force-data-breach-settlement",
@@ -1945,6 +1966,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "oca:rivera-valley-strong-credit-union-california-wage-paga-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Valley Strong Credit Union $175K California Wage & PAGA Settlement",
+   "url": "https://openclassactions.com/settlements/paga/rivera-valley-strong-credit-union-california-wage-paga-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-01-08",
+   "deadline_text": "opt-out/objection Jan 8, 2027",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 Rivera v. Valley Strong Credit Union, San Joaquin Super. Ct. STK-CV-UOE-2023-6231 \u00b7 non-exempt employees in California, Jun 15, 2022 \u2013 Jul 31, 2024 \u00b7 est. 341 class members \u00b7 final approval hearing not yet confirmed \u00b7 ILYM Group \u00b7 CA residents",
+   "region": "CA residents",
+   "category": "paga",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "oca:dmy-iv-planet-labs-stockholder-class-action-settlement",
@@ -4814,6 +4856,27 @@
    "first_seen": "2026-10-20"
   },
   {
+   "id": "oca:velo-chicken-choice-california-wage-paga-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Chicken Choice $245K California Wage & PAGA Settlement",
+   "url": "https://openclassactions.com/settlements/paga/velo-chicken-choice-california-wage-paga-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-02-08",
+   "deadline_text": "opt-out/objection Feb 8, 2027",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 Velo v. Chicken Choice, Santa Clara Super. Ct. \u00b7 hourly non-exempt employees in California, Jun 26, 2020 \u2013 Jun 17, 2025 \u00b7 final approval hearing Jan 27, 2027 \u00b7 CA residents",
+   "region": "CA residents",
+   "category": "paga",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "oca:designed-receivable-solutions-data-breach-settlement",
    "source": "OpenClassActions",
    "title": "Designed Receivable Solutions $1.2M Data Breach Settlement \u2014 $50 Cash, $150 More in California",
@@ -6024,6 +6087,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "oca:paiz-s-carol-massie-california-wage-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "S Carol Massie $700K California Wage Settlement",
+   "url": "https://openclassactions.com/settlements/paga/paiz-s-carol-massie-california-wage-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-03-01",
+   "deadline_text": "opt-out/objection Mar 1, 2027",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 Paiz v. S Carol Massie, Inc., Los Angeles Super. Ct. 24STCV01283 \u00b7 hourly non-exempt employees in California, Jan 17, 2020 \u2013 Sep 30, 2023 \u00b7 final approval hearing Mar 22, 2027 \u00b7 CPT Group \u00b7 CA residents",
+   "region": "CA residents",
+   "category": "paga",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "oca:bofa-securities-treasury-restitution-fund",
@@ -8183,6 +8267,27 @@
    "first_seen": "2026-12-13"
   },
   {
+   "id": "oca:noorwala-bti-solutions-california-wage-paga-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "BTI Solutions $1.1M California Wage & PAGA Settlement",
+   "url": "https://openclassactions.com/settlements/paga/noorwala-bti-solutions-california-wage-paga-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Opt-out/objection date Dec 21, 2026 (passed) \u00b7 Automatic payment \u2014 no claim form \u00b7 Noorwala v. BTI Solutions, San Diego Super. Ct. 25CU025024C \u00b7 hourly non-exempt employees in California, May 1, 2021 \u2013 Jun 22, 2026 \u00b7 final approval hearing Feb 26, 2027 \u00b7 CPT Group \u00b7 CA residents",
+   "region": "CA residents",
+   "category": "paga",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "oca:baby-brezza-superfast-sterilizer-dryer-recall",
    "source": "OpenClassActions",
    "title": "Baby Brezza Sterilizer Dryer Recall \u2014 29,000 Units, Free Replacement",
@@ -9632,6 +9737,27 @@
    "first_seen": "2000-01-01"
   },
   {
+   "id": "oca:rios-mch-electric-california-wage-paga-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "MCH Electric $990K California Wage & PAGA Settlement",
+   "url": "https://openclassactions.com/settlements/paga/rios-mch-electric-california-wage-paga-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Opt-out/objection date Dec 3, 2026 (passed) \u00b7 Automatic payment \u2014 no claim form \u00b7 Rios v. MCH Electric, Alameda Super. Ct. RG21103287 \u00b7 non-exempt/hourly employees in California, Jun 30, 2020 \u2013 Jul 8, 2026 \u00b7 net fund ~$490,000 \u00b7 final approval hearing Jan 20, 2027 \u00b7 CPT Group \u00b7 CA residents",
+   "region": "CA residents",
+   "category": "paga",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "oca:mvb-bank-overdraft-nsf-fee-settlement",
    "source": "OpenClassActions",
    "title": "MVB Bank $300K Overdraft & NSF Fee Settlement \u2014 Automatic Payments",
@@ -10533,6 +10659,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-11-19"
+  },
+  {
+   "id": "oca:mccarroll-silver-tree-home-health-california-wage-paga-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Silver Tree Home Health $300K California Wage & PAGA Settlement",
+   "url": "https://openclassactions.com/settlements/paga/mccarroll-silver-tree-home-health-california-wage-paga-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Opt-out/objection date Nov 30, 2026 (passed) \u00b7 Automatic payment \u2014 no claim form \u00b7 McCarroll v. Silver Tree Home Health, San Diego Super. Ct. 25CU012778C \u00b7 non-exempt hourly employees, Mar 11, 2021 \u2013 Apr 6, 2026 \u00b7 funded in five installments through Jan 2029 \u00b7 final approval hearing Feb 5, 2027 \u00b7 CPT Group \u00b7 CA residents",
+   "region": "CA residents",
+   "category": "paga",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "oca:smith-nephew-401k-erisa-class-action-settlement",
