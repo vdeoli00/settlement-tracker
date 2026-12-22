@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-22T14:19:26+00:00",
+ "updated": "2026-12-22T23:17:40+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 576
+   "count": 578
   },
   "Top Class Actions": {
    "ok": true,
-   "count": 74
+   "count": 75
   }
  },
  "items": [
@@ -4405,6 +4405,27 @@
    "first_seen": "2026-11-02"
   },
   {
+   "id": "oca:lawson-contemporary-home-services-washington-wage-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Contemporary Home Services $570K Washington Wage Settlement",
+   "url": "https://openclassactions.com/settlements/wage-and-hours/lawson-contemporary-home-services-washington-wage-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-02-02",
+   "deadline_text": "Feb 2, 2027 (Claim Form, mail or fax)",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Proof: mailed Claim Form with claim number \u00b7 Lawson v. Contemporary Home Services, Inc., King County Super. Ct. 26-2-01475-2 KNT \u00b7 hourly and non-exempt employees in Washington, Jan 8, 2023 \u2013 Jul 1, 2026 \u00b7 est. ~$625 average (OCA estimate), by W-2 wages \u00b7 final approval hearing Apr 9, 2027 \u00b7 CPT Group \u00b7 WA residents",
+   "region": "WA residents",
+   "category": "wage and hours",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "oca:elite-diners-california-restaurant-wage-paga-class-action-settlement",
    "source": "OpenClassActions",
    "title": "Elite Diners $675K California Restaurant Wage & PAGA Settlement \u2014 Automatic Payment",
@@ -7590,6 +7611,27 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "tca:toyota-rav4-lexus-power-cable-class-action-settlement",
+   "source": "Top Class Actions",
+   "title": "Toyota RAV4, Lexus power cable class action settlement",
+   "url": "https://topclassactions.com/lawsuit-settlements/toyota-rav4-lexus-power-cable-class-action-settlement/",
+   "claim_url": "https://toyotaconnectorsettlement.com/Login",
+   "deadline": "2028-03-27",
+   "deadline_text": "03/27/2028",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Varies. Eligible class members may receive reimbursement for documented repair, towing, storage and reasonable rental costs, plus a 10-year, unlimited-mileage warranty on covered components.",
+   "proof_text": "Proof of purchase: Invoices, receipts or digital records documenting repair, towing, storage or reasonable rental car costs, plus proof of payment for each claimed expense",
+   "region": "",
+   "category": "",
+   "summary": "Toyota has agreed to a class action settlement to resolve claims it sold vehicles with defective hybrid system power cables that could corrode or fail prematurely. The Toyota settlement benefits individuals, businesses and organizations that owned, purchased or leased a covered vehicle on or before Aug. 19, 2026. The vehicle must have been distributed for sale or lease in one of the 50 states, Washington, D.C., Puert",
+   "also": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "oca:federal-indian-hospitals-class-action-settlement",
    "source": "OpenClassActions",
    "title": "Federal Indian Hospitals Settlement (Canada) \u2014 $10,000 to $200,000 CAD",
@@ -8055,27 +8097,6 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-10-18"
-  },
-  {
-   "id": "oca:aion-management-virginia-apartment-fees-class-action-settlement",
-   "source": "OpenClassActions",
-   "title": "AION Management Virginia Apartment Fee Settlement \u2014 About $141 Automatically, No Claim Form",
-   "url": "https://openclassactions.com/settlements/consumer-protection/aion-management-virginia-apartment-fees-class-action-settlement.php",
-   "claim_url": null,
-   "deadline": null,
-   "deadline_text": "Pending \u2014 Final Approval Oct 21, 2026",
-   "opt_out": false,
-   "proof": "automatic",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": 141.0,
-   "payout_text": "About $141 Automatically, No Claim Form",
-   "proof_text": "Automatic payment \u2014 no claim form \u00b7 VA residents",
-   "region": "VA residents",
-   "category": "consumer protection",
-   "summary": "",
-   "also": [],
-   "first_seen": "2000-01-01"
   },
   {
    "id": "oca:krueger-oak-view-group-acrisure-arena-california-wage-paga-class-action-settlement",
@@ -8832,6 +8853,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2000-01-01"
+  },
+  {
+   "id": "oca:costco-washington-wage-hour-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Costco $15M Washington Wage Settlement",
+   "url": "https://openclassactions.com/settlements/wage-and-hours/costco-washington-wage-hour-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "No claim form, automatic payment \u00b7 Opt-out and objection deadline: Jan 18, 2027 (extended) \u00b7 Madera v. Costco Wholesale Corporation, King County Super. Ct. 26-2-02879-6 SEA \u00b7 non-exempt Costco employees in Washington, Dec 24, 2022 \u2013 Sept 6, 2026 \u00b7 pro rata by weeks worked \u00b7 final approval hearing Mar 12, 2027 \u00b7 Atticus Administration \u00b7 WA residents",
+   "region": "WA residents",
+   "category": "wage and hours",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "oca:credit-exterminators-earn-company-croa-class-action-settlement",
