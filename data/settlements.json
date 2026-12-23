@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:00:06+00:00",
+ "updated": "2026-12-23T23:12:42+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "Top Class Actions": {
    "ok": true,
-   "count": 73
+   "count": 74
   }
  },
  "items": [
@@ -2107,7 +2107,7 @@
    "no_proof_amount": null,
    "payout_max": null,
    "payout_text": "Cash payment of up to twice the total subscription costs and/or a three-month subscription voucher",
-   "proof_text": "Proof of purchase: ExpressVPN account email address and password",
+   "proof_text": "Proof of purchase: Notice ID",
    "region": "CA residents",
    "category": "",
    "summary": "ExpressVPN has agreed to a $3.9 million class action settlement to resolve claims it failed to clearly disclose automatic renewal terms for ExpressVPN subscription renewals. The ExpressVPN settlement benefits California residents who bought an automatically renewing ExpressVPN subscription and paid at least one automatic renewal charge from Sept. 15, 2022, through June 13, 2025. Plaintiffs claim in the class action l",
@@ -5154,7 +5154,7 @@
    "source": "OpenClassActions",
    "title": "Baltimore Medical System Data Breach Settlement \u2014 Up to $2,000 Plus Medical Monitoring",
    "url": "https://openclassactions.com/settlements/data-breaches/baltimore-medical-system-data-breach-settlement.php",
-   "claim_url": null,
+   "claim_url": "https://forms.bmsdataincidentsettlement.com/efiling/fr/tform/baltimoremedicalsysteminc_claimform/new?form-version=1&amp;fr-wizard-page=section-1",
    "deadline": "2027-02-11",
    "deadline_text": "February 11, 2027",
    "opt_out": false,
@@ -5166,8 +5166,13 @@
    "proof_text": "Documentation required (online form requires the Class Member ID from the notice; receipts or statements for documented losses) \u00b7 In re Baltimore Medical System, Inc. Data Breach Litigation, Circuit Court for Baltimore County, Md. No. C-03-CV-25-004557 \u00b7 people notified their information may have been impacted in the September 2025 cyberattack (about 200,954) \u00b7 up to $2,000 per person in documented fraud or identity theft losses from a $1,000,000 cap, plus one year of Kroll medical data monitoring for all class members \u00b7 final approval hearing February 26, 2027",
    "region": "",
    "category": "data breaches",
-   "summary": "",
-   "also": [],
+   "summary": "Baltimore Medical System has agreed to a class action settlement to resolve claims it failed to protect patients\u2019 and employees\u2019 personal and medical information in a September 2025 data breach. The Baltimore Medical System settlement benefits individuals who were notified that their personal information may have been affected by the data breach on or about Sept. 16, 2025. Plaintiffs allege that an unauthorized perso",
+   "also": [
+    {
+     "source": "Top Class Actions",
+     "url": "https://topclassactions.com/lawsuit-settlements/baltimore-medical-system-data-breach-class-action-settlement/"
+    }
+   ],
    "first_seen": "2026-12-12"
   },
   {
