@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T23:17:40+00:00",
+ "updated": "2026-12-23T06:14:27+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 578
+   "count": 579
   },
   "Top Class Actions": {
    "ok": true,
@@ -11,121 +11,6 @@
   }
  },
  "items": [
-  {
-   "id": "oca:electronics-for-imaging-efi-data-breach-settlement",
-   "source": "OpenClassActions",
-   "title": "Electronics for Imaging (EFI) Data Breach Settlement \u2014 $75 or Up to $5,000",
-   "url": "https://openclassactions.com/settlements/data-breaches/electronics-for-imaging-efi-data-breach-settlement.php",
-   "claim_url": null,
-   "deadline": "2026-12-22",
-   "deadline_text": "December 22, 2026",
-   "opt_out": false,
-   "proof": "notice_id",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": 5000.0,
-   "payout_text": "$75 or Up to $5,000",
-   "proof_text": "ID/code from notice required",
-   "region": "",
-   "category": "data breaches",
-   "summary": "",
-   "also": [],
-   "first_seen": "2000-01-01"
-  },
-  {
-   "id": "oca:knotts-berry-farm-great-america-processing-fee-class-action-settlement",
-   "source": "OpenClassActions",
-   "title": "Knott\u2019s Berry Farm & Great America Ticket Fee Settlement \u2014 $8 Credit or $8 Cash",
-   "url": "https://openclassactions.com/settlements/deceptive-pricing/knotts-berry-farm-great-america-processing-fee-class-action-settlement.php",
-   "claim_url": "https://www.knottsgreatamericasettlement.com/submit-claim",
-   "deadline": "2026-12-22",
-   "deadline_text": "December 22, 2026",
-   "opt_out": false,
-   "proof": "unknown",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": 8.0,
-   "payout_text": "$8 Credit or $8 Cash",
-   "proof_text": "$8 credit automatic \u00b7 $8 cash claim needs Notice ID and Confirmation Code to file online \u00b7 CA online ticket buyers 2020\u20132024",
-   "region": "",
-   "category": "deceptive pricing",
-   "summary": "Six Flags agreed to pay $11.24 million as part of a class action settlement to resolve claims it charged illegal processing fees for Knott\u2019s Berry Farm tickets. The Knott\u2019s Berry Farm settlement benefits consumers who were charged a processing fee when purchasing non-season tickets to Knott\u2019s Berry Farm or Knott\u2019s Soak City from Six Flags between June 28, 2020, and July 1, 2024. The class action lawsuit claims Six Fl",
-   "also": [
-    {
-     "source": "Top Class Actions",
-     "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/11-24m-knotts-berry-farm-processing-fee-class-action-settlement/"
-    }
-   ],
-   "first_seen": "2026-10-20"
-  },
-  {
-   "id": "oca:koalafi-michigan-lease-to-own-attorney-general-settlement",
-   "source": "OpenClassActions",
-   "title": "Koalafi Michigan $3.25M Lease-to-Own Settlement",
-   "url": "https://openclassactions.com/settlements/koalafi-michigan-lease-to-own-attorney-general-settlement.php",
-   "claim_url": null,
-   "deadline": "2026-12-22",
-   "deadline_text": "December 22, 2026",
-   "opt_out": false,
-   "proof": "unknown",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": null,
-   "payout_text": "",
-   "proof_text": "Name checked against eligible list \u00b7 Michigan residents with Koalafi lease-to-own agreements, Nov. 1, 2019\u2013May 13, 2026",
-   "region": "Michigan residents with Koalafi lease-to-own agreements, Nov. 1, 2019\u2013May 13, 2026",
-   "category": "",
-   "summary": "",
-   "also": [],
-   "first_seen": "2026-12-20"
-  },
-  {
-   "id": "oca:nevro-corp-data-breach-settlement",
-   "source": "OpenClassActions",
-   "title": "Nevro Data Breach Settlement \u2014 $60 (California) or $35, Up to $2,500",
-   "url": "https://openclassactions.com/settlements/data-breaches/nevro-corp-data-breach-settlement.php",
-   "claim_url": "https://nevrocorpdataincidentsettlement.com/form/claim",
-   "deadline": "2026-12-22",
-   "deadline_text": "December 22, 2026",
-   "opt_out": false,
-   "proof": "notice_id",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": 2500.0,
-   "payout_text": "$60 (California) or $35, Up to $2,500",
-   "proof_text": "ID/code from notice required",
-   "region": "",
-   "category": "data breaches",
-   "summary": "Nevro Corp. has agreed to a class action settlement to resolve claims it failed to protect personal information in a 2024 data breach. The Nevro settlement benefits anyone in the United States whose personally identifiable information was accessed or exfiltrated in a data breach that took place between Nov. 21, 2024, and Dec. 1, 2024. Nevro is a medical technology company that develops spinal cord stimulation systems",
-   "also": [
-    {
-     "source": "Top Class Actions",
-     "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/nevro-data-breach-class-action-settlement/"
-    }
-   ],
-   "first_seen": "2026-11-24"
-  },
-  {
-   "id": "oca:trc-staffing-data-breach-settlement",
-   "source": "OpenClassActions",
-   "title": "TRC Staffing Data Breach Settlement \u2014 Up to $200 or $5,000 Documented",
-   "url": "https://openclassactions.com/settlements/data-breaches/trc-staffing-data-breach-settlement.php",
-   "claim_url": null,
-   "deadline": "2026-12-22",
-   "deadline_text": "December 22, 2026",
-   "opt_out": false,
-   "proof": "notice_id",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": 5000.0,
-   "payout_text": "Up to $200 or $5,000 Documented",
-   "proof_text": "ID/code from notice required",
-   "region": "",
-   "category": "data breaches",
-   "summary": "",
-   "also": [],
-   "first_seen": "2000-01-01"
-  },
   {
    "id": "oca:jefferson-blount-st-clair-mental-health-authority-data-breach-settlement",
    "source": "OpenClassActions",
@@ -4204,6 +4089,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "oca:georgia-auto-pawn-tcpa-prerecorded-calls-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Georgia Auto Pawn $525K Robocall Settlement",
+   "url": "https://openclassactions.com/settlements/tcpa/georgia-auto-pawn-tcpa-prerecorded-calls-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-02-01",
+   "deadline_text": "Feb 1, 2027",
+   "opt_out": false,
+   "proof": "notice_id",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "ID/code from notice required \u00b7 Watson v. Georgia Auto Pawn, Inc., N.D. Ga. 1:25-cv-00906 \u00b7 about 569 people whose cell numbers are on the class list and got prerecorded calls, Feb 20, 2021 \u2013 Nov 17, 2026 \u00b7 $525,000 fund, estimated $4,500 per valid claim",
+   "region": "",
+   "category": "tcpa",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-23"
   },
   {
    "id": "oca:johnson-controls-data-breach-settlement",
