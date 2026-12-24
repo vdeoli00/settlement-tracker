@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T14:08:01+00:00",
+ "updated": "2026-12-24T23:03:56+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 573
+   "count": 576
   },
   "Top Class Actions": {
    "ok": true,
@@ -728,6 +728,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-10-17"
+  },
+  {
+   "id": "oca:western-union-fraud-victims-remission-phase-3",
+   "source": "OpenClassActions",
+   "title": "$586M Western Union Fraud Remission Phase 3 \u2014 Deadline Extended",
+   "url": "https://openclassactions.com/settlements/western-union-fraud-victims-remission-phase-3.php",
+   "claim_url": null,
+   "deadline": "2026-12-31",
+   "deadline_text": "December 31, 2026",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Deadline Extended",
+   "proof_text": "Documentation required \u00b7 Money Transfer Control Number (MTCN) for each transfer \u00b7 extended from August 19, 2026",
+   "region": "",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-24"
   },
   {
    "id": "oca:john-deere-right-to-repair-class-action-settlement",
@@ -4610,6 +4631,27 @@
    "first_seen": "2026-12-16"
   },
   {
+   "id": "oca:reyes-panchos-mexican-restaurant-california-wage-paga-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Pancho\u2019s Mexican Restaurant $190K California Wage & PAGA Settlement \u2014 Automatic Payment",
+   "url": "https://openclassactions.com/settlements/paga/reyes-panchos-mexican-restaurant-california-wage-paga-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-02-05",
+   "deadline_text": "February 5, 2027 (Opt-Out)",
+   "opt_out": true,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Automatic Payment",
+   "proof_text": "Automatic payment \u2014 no claim form \u00b7 Reyes v. JDA Business Ventures, Inc. dba Pancho\u2019s Mexican Restaurant, San Bernardino Super. Ct. CIVSB2229066 \u00b7 CA hourly non-exempt employees, Oct. 31, 2018 \u2013 May 5, 2022 \u00b7 est. ~$21 per workweek (OCA estimate) \u00b7 final approval hearing May 5, 2027 \u00b7 CPT Group \u00b7 CA residents",
+   "region": "CA residents",
+   "category": "paga",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "oca:curran-progressive-colorado-total-loss-class-action-settlement",
    "source": "OpenClassActions",
    "title": "Progressive Colorado Total-Loss Settlement \u2014 $15.2M for Underpaid Totaled Vehicles",
@@ -5180,7 +5222,7 @@
    "source": "OpenClassActions",
    "title": "Krave Kratom & 7-OH Settlement \u2014 $50 With No Receipt or Up to $1,000",
    "url": "https://openclassactions.com/settlements/false-advertising/krave-kratom-7-oh-class-action-settlement.php",
-   "claim_url": null,
+   "claim_url": "https://www.kravekratomsettlement.com/claims_filing.html",
    "deadline": "2027-02-12",
    "deadline_text": "February 12, 2027",
    "opt_out": false,
@@ -5192,8 +5234,13 @@
    "proof_text": "No proof required for the $50 Tier B claim (sworn statement; no-notice online form needs no Notice ID) \u00b7 M.G., et al. v. Ashlynn Marketing Group, Inc., San Diego County Super. Ct. No. 25CU057198N \u00b7 U.S. buyers of Krave, Se7en, Krave Hydroxy and other kratom or 7-OH products, Feb. 16, 2020 \u2013 Nov. 13, 2026 \u00b7 direct website buyers paid automatically (Tier A, est. $100\u2013$111) \u00b7 up to $1,000 with proof (Tier C) \u00b7 final approval hearing April 16, 2027",
    "region": "",
    "category": "false advertising",
-   "summary": "",
-   "also": [],
+   "summary": "Ashlynn Marketing Group Inc., doing business as Krave, has agreed to pay up to $8.9 million to settle class action claims that it failed to disclose that its kratom and 7-OH products could be addictive and cause withdrawal . The Krave settlement benefits people in the United States who bought Krave kratom powder, capsules or extracts, or Se7en or Krave Hydroxy 7-OH products, from Feb. 16, 2020, through Nov. 13, 2026.",
+   "also": [
+    {
+     "source": "Top Class Actions",
+     "url": "https://topclassactions.com/lawsuit-settlements/8-9m-krave-kratom-class-action-settlement/"
+    }
+   ],
    "first_seen": "2026-12-16"
   },
   {
@@ -9520,6 +9567,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-12-18"
+  },
+  {
+   "id": "oca:lacmta-line-instructors-wage-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "LA Metro $1.73M Line Instructor Wage Settlement",
+   "url": "https://openclassactions.com/settlements/wage-and-hours/lacmta-line-instructors-wage-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "No claim form, automatic payment \u00b7 $1,728,000 for about 362 LA Metro (LACMTA) bus and train line instructors in California (July 30, 2022 \u2013 Dec. 1, 2026), pro rata by workweeks \u00b7 opt-out/objection deadline is 30 days after notice mailing \u00b7 final approval hearing May 3, 2027 \u00b7 Sipaque v. LACMTA, L.A. Super. Ct. 25STCV36965 \u00b7 ILYM Group \u00b7 CA residents",
+   "region": "CA residents",
+   "category": "wage and hours",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-24"
   },
   {
    "id": "oca:lx-hausys-tn-visa-workers-class-action-settlement",
