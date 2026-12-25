@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:24:41+00:00",
+ "updated": "2026-12-25T18:49:15+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "Top Class Actions": {
    "ok": true,
-   "count": 73
+   "count": 72
   }
  },
  "items": [
@@ -9291,6 +9291,27 @@
    "first_seen": "2026-12-21"
   },
   {
+   "id": "oca:ivars-acres-of-clams-seattle-rest-break-settlement",
+   "source": "OpenClassActions",
+   "title": "Ivar\u2019s $443K Seattle Break Settlement for 256 Workers",
+   "url": "https://openclassactions.com/settlements/wage-and-hours/ivars-acres-of-clams-seattle-rest-break-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Seattle Office of Labor Standards settlement announced December 9, 2026 \u00b7 $443,330.52 to 256 employees over alleged missed meal and rest breaks \u00b7 no claim form announced",
+   "region": "",
+   "category": "wage and hours",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-25"
+  },
+  {
    "id": "oca:jkmax-heated-blanket-heating-pad-recall",
    "source": "OpenClassActions",
    "title": "JKMAX Heated Blanket & Heating Pad Recall \u2014 Full Refund",
@@ -10215,6 +10236,27 @@
    "first_seen": "2000-01-01"
   },
   {
+   "id": "oca:revolve-eminent-california-wage-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Revolve $2.1M California Wage Settlement \u2014 Automatic Payment",
+   "url": "https://openclassactions.com/settlements/wage-and-hours/revolve-eminent-california-wage-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Automatic Payment",
+   "proof_text": "No claim form, automatic payment \u00b7 $2,100,000 for about 3,158 California hourly employees of Eminent, Inc. (Revolve) and Revolve Group (April 6, 2020 \u2013 March 30, 2026), about $387 average \u00b7 response deadline passed December 4, 2026 \u00b7 final approval hearing January 12, 2027 \u00b7 Gonzalez v. Eminent, L.A. Super. Ct. 22STCV31998 \u00b7 CA residents",
+   "region": "CA residents",
+   "category": "wage and hours",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-25"
+  },
+  {
    "id": "oca:ricky-joy-sour-crush-candy-recall",
    "source": "OpenClassActions",
    "title": "Ricky Joy Sour Crush Candy Recall \u2014 $3 a Bottle",
@@ -10822,6 +10864,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-12-19"
+  },
+  {
+   "id": "oca:verrica-pharmaceuticals-securities-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Verrica $4M Securities Settlement (VRCA) \u2014 About $0.75 a Share",
+   "url": "https://openclassactions.com/settlements/securities/verrica-pharmaceuticals-securities-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 0.75,
+   "payout_text": "About $0.75 a Share",
+   "proof_text": "Pro rata share of $4 million (est. avg. $0.75/share before fees and costs, about $0.44 after) for buyers of Verrica common stock May 19, 2021 \u2013 May 24, 2022. Deadline: April 14, 2027. Proof: Required.",
+   "region": "",
+   "category": "securities",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-25"
   },
   {
    "id": "oca:vevor-bmx-bicycle-chain-guard-recall",
