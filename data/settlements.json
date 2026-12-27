@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T22:01:14+00:00",
+ "updated": "2026-12-27T05:58:27+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 592
+   "count": 595
   },
   "Top Class Actions": {
    "ok": true,
@@ -6063,6 +6063,27 @@
    "first_seen": "2026-12-16"
   },
   {
+   "id": "oca:mcbs-data-breach-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "MCBS Data Breach Settlement \u2014 Up to $2,500",
+   "url": "https://openclassactions.com/settlements/data-breaches/mcbs-data-breach-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-03-08",
+   "deadline_text": "March 8, 2027",
+   "opt_out": false,
+   "proof": "notice_id",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 2500.0,
+   "payout_text": "Up to $2,500",
+   "proof_text": "ID/code from notice required",
+   "region": "",
+   "category": "data breaches",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-27"
+  },
+  {
    "id": "oca:generic-drugs-state-ag-consumer-settlement",
    "source": "OpenClassActions",
    "title": "State AG Generic Drug Consumer Settlement \u2014 $96.5M",
@@ -7032,6 +7053,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-12-14"
+  },
+  {
+   "id": "oca:optimum-new-jersey-cable-refund-settlement",
+   "source": "OpenClassActions",
+   "title": "Optimum New Jersey Cable Refund \u2014 $37",
+   "url": "https://openclassactions.com/settlements/consumer-protection/optimum-new-jersey-cable-refund-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-04-20",
+   "deadline_text": "April 20, 2027",
+   "opt_out": false,
+   "proof": "notice_id",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 37.0,
+   "payout_text": "$37",
+   "proof_text": "online form needs the Claim ID and PIN from the notice \u00b7 NJ residents",
+   "region": "NJ residents",
+   "category": "consumer protection",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-27"
   },
   {
    "id": "oca:oregon-tax-foreclosure-surplus-proceeds-class-action-settlement",
@@ -10843,6 +10885,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-12-21"
+  },
+  {
+   "id": "oca:class-action-settlements-deadlines-new-lawsuits-week-of-december-27-2026",
+   "source": "OpenClassActions",
+   "title": "Settlement Deadlines and New Class Actions: Week of Dec. 27, 2026",
+   "url": "https://openclassactions.com/news/class-action-settlements-deadlines-new-lawsuits-week-of-december-27-2026.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Weekly roundup \u00b7 34 settlement deadlines Dec. 27, 2026 \u2013 Jan. 2, 2027 (20 on Monday, Dec. 28), 8 new settlements open for claims, 17 automatic, more than 100 new lawsuits",
+   "region": "",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-27"
   },
   {
    "id": "oca:sharecare-securities-class-action-settlement",
