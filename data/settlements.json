@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-28T06:55:27+00:00",
+ "updated": "2026-12-28T22:41:21+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 612
+   "count": 614
   },
   "Top Class Actions": {
    "ok": true,
-   "count": 72
+   "count": 73
   }
  },
  "items": [
@@ -5129,8 +5129,13 @@
    "proof_text": "Automatic payment \u2014 no claim form \u00b7 $842,647 fund + $32,353 fee forgiveness for OceanFirst customers charged certain overdraft fees June 1, 2018 \u2013 Feb. 10, 2026 \u00b7 Herbert v. OceanFirst Bank, N.J. Super. Ct., Ocean County, OCN-L-1571-24",
    "region": "",
    "category": "overdraft fees",
-   "summary": "",
-   "also": [],
+   "summary": "OceanFirst Bank has agreed to an $875,000 class action settlement to resolve claims it charged customers improper overdraft and account fees. The OceanFirst Bank settlement benefits current and former OceanFirst Bank customers who opened a checking account, or became a customer with respect to one, before Feb. 10, 2014, and were charged certain unrefunded fees from June 1, 2018, through Feb. 10, 2026. The class actio",
+   "also": [
+    {
+     "source": "Top Class Actions",
+     "url": "https://topclassactions.com/lawsuit-settlements/875k-oceanfirst-bank-overdraft-fees-class-action-settlement/"
+    }
+   ],
    "first_seen": "2026-12-15"
   },
   {
@@ -8535,6 +8540,27 @@
    "first_seen": "2026-12-21"
   },
   {
+   "id": "oca:bellring-brands-securities-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "BellRing Brands $50M Stock Settlement (BRBR): Claims Not Open Yet",
+   "url": "https://openclassactions.com/settlements/securities/bellring-brands-securities-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "Pending \u2014 claims not open yet",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Proof required: trading records \u00b7 BellRing Brands (BRBR) common stock bought August 6, 2024 through May 4, 2026 \u00b7 In re BellRing Brands, Inc. Securities Litigation, S.D.N.Y. 1:26-cv-00575 \u00b7 est. average $0.31 per damaged share before fees \u00b7 Verita Global",
+   "region": "",
+   "category": "securities",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-28"
+  },
+  {
    "id": "oca:majco-big-brand-tire-california-wage-paga-class-action-settlement",
    "source": "OpenClassActions",
    "title": "Big Brand Tire $2.3M Wage & PAGA Settlement \u2014 Automatic Payment",
@@ -10276,6 +10302,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2000-01-01"
+  },
+  {
+   "id": "oca:microvast-securities-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Microvast $16.5M Stock Settlement (MVST): Claims Not Open Yet",
+   "url": "https://openclassactions.com/settlements/securities/microvast-securities-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "Pending \u2014 not confirmed",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Proof requirements not yet confirmed (claim form not available) \u00b7 Microvast (MVST) common stock bought October 19, 2022 through April 1, 2024 \u00b7 Schelling v. Microvast Holdings, Inc., S.D. Tex. 4:23-cv-04565 \u00b7 about $16.5M per the company\u2019s November 2026 10-Q",
+   "region": "",
+   "category": "securities",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-28"
   },
   {
    "id": "oca:clorox-mistolin-lestoil-cleaner-recall",
