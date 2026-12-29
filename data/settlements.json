@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-29T07:22:41+00:00",
+ "updated": "2026-12-29T20:08:09+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 614
+   "count": 602
   },
   "Top Class Actions": {
    "ok": true,
-   "count": 73
+   "count": 68
   }
  },
  "items": [
@@ -83,27 +83,6 @@
     }
    ],
    "first_seen": "2026-11-02"
-  },
-  {
-   "id": "tca:2m-covenant-health-data-breach-class-action-settlement",
-   "source": "Top Class Actions",
-   "title": "$2M Covenant Health data breach class action settlement",
-   "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2m-covenant-health-data-breach-class-action-settlement/",
-   "claim_url": "https://forms.covenanthealthdatasettlement.com/efiling/fr/tform/covenanthealth_claimform/new?form-version=1",
-   "deadline": "2026-12-30",
-   "deadline_text": "12/30/2026",
-   "opt_out": false,
-   "proof": "notice_id",
-   "no_proof_option": true,
-   "no_proof_amount": null,
-   "payout_max": 5000.0,
-   "payout_text": "Up to $5,000 for documented losses or a pro rata cash payment of $75",
-   "proof_text": "Proof of purchase: Class members who wish to claim documented losses must submit receipts, invoices, credit card statements, phone bills or other third-party documentation, excluding self-prepared documentation.",
-   "region": "",
-   "category": "",
-   "summary": "Covenant Health agreed to a $2 million class action settlement to resolve claims that it failed to prevent a 2025 data breach that compromised sensitive patient information. The Covenant Health settlement benefits individuals whose private information was compromised in the Covenant Health data breach on May 18, 2025, and who received a notice of the data breach. Plaintiffs in the class action lawsuit accused Covenan",
-   "also": [],
-   "first_seen": "2026-11-22"
   },
   {
    "id": "oca:tennessee-mariner-finance-restitution-settlement",
@@ -4598,7 +4577,7 @@
    "source": "OpenClassActions",
    "title": "Covenant Health $2M Data Breach Settlement \u2014 Est. $75 or Up to $5,000",
    "url": "https://openclassactions.com/settlements/data-breaches/covenant-health-data-breach-settlement.php",
-   "claim_url": null,
+   "claim_url": "https://forms.covenanthealthdatasettlement.com/efiling/fr/tform/covenanthealth_claimform/new?form-version=1",
    "deadline": "2027-02-11",
    "deadline_text": "February 11, 2027",
    "opt_out": false,
@@ -4610,8 +4589,13 @@
    "proof_text": "ID/code from notice required",
    "region": "",
    "category": "data breaches",
-   "summary": "",
-   "also": [],
+   "summary": "Covenant Health agreed to a $2 million class action settlement to resolve claims that it failed to prevent a 2025 data breach that compromised sensitive patient information. The Covenant Health settlement benefits individuals whose private information was compromised in the Covenant Health data breach on May 18, 2025, and who received a notice of the data breach. Plaintiffs in the class action lawsuit accused Covenan",
+   "also": [
+    {
+     "source": "Top Class Actions",
+     "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2m-covenant-health-data-breach-class-action-settlement/"
+    }
+   ],
    "first_seen": "2026-10-20"
   },
   {
@@ -6714,6 +6698,27 @@
    "first_seen": "2026-12-21"
   },
   {
+   "id": "oca:blue-and-co-data-breach-settlement",
+   "source": "OpenClassActions",
+   "title": "Blue & Co. $3.15M Data Breach Settlement \u2014 Up to $5,000 for Losses",
+   "url": "https://openclassactions.com/settlements/data-breaches/blue-and-co-data-breach-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-04-13",
+   "deadline_text": "April 13, 2027",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 5000.0,
+   "payout_text": "Up to $5,000 for Losses",
+   "proof_text": "Proof requirements not yet confirmed (claim form not open) \u00b7 breach learned of December 9, 2024 \u00b7 about 591,791 people \u00b7 S.D. Ind.",
+   "region": "",
+   "category": "data breaches",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-29"
+  },
+  {
    "id": "oca:eeoc-cvent-age-discrimination-settlement",
    "source": "OpenClassActions",
    "title": "Cvent EEOC Age Discrimination Settlement",
@@ -8656,6 +8661,27 @@
    "first_seen": "2000-01-01"
   },
   {
+   "id": "oca:concord-management-florida-security-deposit-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Concord Management Florida Security Deposit Settlement \u2014 $1.85M, Paid Automatically",
+   "url": "https://openclassactions.com/settlements/real-estate/concord-management-florida-security-deposit-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "Approved \u2014 Payments Pending",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "$1.85M, Paid Automatically",
+   "proof_text": "Final approval order signed December 9, 2026 \u00b7 Automatic payment \u2014 no claim form \u00b7 FL residents",
+   "region": "FL residents",
+   "category": "real estate",
+   "summary": "",
+   "also": [],
+   "first_seen": "2026-12-29"
+  },
+  {
    "id": "oca:cornell-georgetown-notre-dame-financial-aid-class-action-settlement",
    "source": "OpenClassActions",
    "title": "Cornell, Georgetown, Notre Dame $113M Aid Settlement",
@@ -8693,8 +8719,13 @@
    "proof_text": "No claim form, automatic payment \u00b7 Opt-out and objection deadline: Jan 18, 2027 (extended) \u00b7 Madera v. Costco Wholesale Corporation, King County Super. Ct. 26-2-02879-6 SEA \u00b7 non-exempt Costco employees in Washington, Dec 24, 2022 \u2013 Sept 6, 2026 \u00b7 pro rata by weeks worked \u00b7 final approval hearing Mar 12, 2027 \u00b7 Atticus Administration \u00b7 WA residents",
    "region": "WA residents",
    "category": "wage and hours",
-   "summary": "",
-   "also": [],
+   "summary": "Costco has agreed to a $15 million class action settlement to resolve claims it failed to pay Washington employees all wages they were owed and provide required meal and rest breaks. The Costco settlement benefits current and former employees who worked for Costco in Washington as nonexempt employees from Dec. 24, 2022, through Sept. 6, 2026 (excluding individuals who had covered claims pending in their own lawsuits ",
+   "also": [
+    {
+     "source": "Top Class Actions",
+     "url": "https://topclassactions.com/lawsuit-settlements/15m-costco-washington-unpaid-wages-class-action-settlement/"
+    }
+   ],
    "first_seen": "2026-12-22"
   },
   {
