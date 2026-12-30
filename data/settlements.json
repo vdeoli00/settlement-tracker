@@ -1,14 +1,13 @@
 {
- "updated": "2026-12-30T06:47:53+00:00",
+ "updated": "2026-12-30T23:47:52+00:00",
  "sources": {
   "OpenClassActions": {
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden",
-   "count": 508
+   "ok": true,
+   "count": 599
   },
   "Top Class Actions": {
    "ok": true,
-   "count": 68
+   "count": 67
   }
  },
  "items": [
@@ -10978,13 +10977,18 @@
    "proof": "automatic",
    "no_proof_option": false,
    "no_proof_amount": null,
-   "payout_max": null,
+   "payout_max": 10.0,
    "payout_text": "Automatic Payment",
    "proof_text": "Automatic payment \u2014 no claim form \u00b7 owners of State Farm Series 8200 universal life policies in force March 7, 2026 \u00b7 opt-out/objection deadline January 8, 2027 \u00b7 final approval hearing February 25, 2027",
    "region": "",
    "category": "",
-   "summary": "",
-   "also": [],
+   "summary": "State Farm has agreed to a $2.5 million class action settlement to resolve claims it improperly deducted cost-of-insurance charges from life insurance policy cash values. The State Farm settlement benefits individuals or entities that owned a series 8200 Flexible Premium Adjustable Life Insurance policy issued and administered by State Farm or its predecessors, if the life insurance policy was in force on March 7, 20",
+   "also": [
+    {
+     "source": "Top Class Actions",
+     "url": "https://topclassactions.com/lawsuit-settlements/2-5m-state-farm-adjustable-life-insurance-class-action-settlement/"
+    }
+   ],
    "first_seen": "2026-12-19"
   },
   {
