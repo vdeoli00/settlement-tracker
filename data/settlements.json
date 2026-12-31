@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T06:47:59+00:00",
+ "updated": "2026-12-31T19:58:21+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 600
+   "count": 599
   },
   "Top Class Actions": {
    "ok": true,
@@ -714,7 +714,7 @@
    "source": "OpenClassActions",
    "title": "Puffy Mattress Pricing Settlement \u2014 $110 Cash or Automatic $110 Credit",
    "url": "https://openclassactions.com/settlements/puffy-california-mattress-pricing-class-action-settlement.php",
-   "claim_url": null,
+   "claim_url": "https://www.californiamattresspricingsettlement.com/submit-claim",
    "deadline": "2027-01-05",
    "deadline_text": "January 5, 2027 (cash claims)",
    "opt_out": false,
@@ -726,8 +726,13 @@
    "proof_text": "ID/code from notice required \u00b7 Webb v. Puffy LLC, San Diego Super. Ct. 26CU036340N \u00b7 CA buyers of mattresses advertised at a discount on Puffy.com, July 29, 2021 \u2013 Aug. 28, 2026 \u00b7 $110 per qualifying order \u00b7 $110 Puffy.com credit automatic without a claim \u00b7 final approval hearing Feb. 19, 2027 \u00b7 Angeion Group \u00b7 CA",
    "region": "",
    "category": "",
-   "summary": "",
-   "also": [],
+   "summary": "Puffy has agreed to pay approximately $2.365 million to resolve a class action lawsuit claiming it deceptively advertised discounts on Puffy mattresses sold through its website. The Puffy settlement benefits consumers who, while in California, bought one or more mattresses advertised at a discount on Puffy.com between July 29, 2021, and Aug. 28, 2026. The Puffy class action lawsuit claims the company advertised fake ",
+   "also": [
+    {
+     "source": "Top Class Actions",
+     "url": "https://topclassactions.com/lawsuit-settlements/2-3m-puffy-mattress-discounts-class-action-settlement/"
+    }
+   ],
    "first_seen": "2026-12-18"
   },
   {
@@ -4483,7 +4488,7 @@
    "source": "OpenClassActions",
    "title": "Covenant Health $2M Data Breach Settlement \u2014 Est. $75 or Up to $5,000",
    "url": "https://openclassactions.com/settlements/data-breaches/covenant-health-data-breach-settlement.php",
-   "claim_url": "https://forms.covenanthealthdatasettlement.com/efiling/fr/tform/covenanthealth_claimform/new?form-version=1",
+   "claim_url": null,
    "deadline": "2027-02-11",
    "deadline_text": "February 11, 2027",
    "opt_out": false,
@@ -4495,13 +4500,8 @@
    "proof_text": "ID/code from notice required",
    "region": "",
    "category": "data breaches",
-   "summary": "Covenant Health agreed to a $2 million class action settlement to resolve claims that it failed to prevent a 2025 data breach that compromised sensitive patient information. The Covenant Health settlement benefits individuals whose private information was compromised in the Covenant Health data breach on May 18, 2025, and who received a notice of the data breach. Plaintiffs in the class action lawsuit accused Covenan",
-   "also": [
-    {
-     "source": "Top Class Actions",
-     "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2m-covenant-health-data-breach-class-action-settlement/"
-    }
-   ],
+   "summary": "",
+   "also": [],
    "first_seen": "2026-10-20"
   },
   {
