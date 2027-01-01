@@ -1,13 +1,13 @@
 {
- "updated": "2027-01-01T07:13:16+00:00",
+ "updated": "2027-01-01T20:01:09+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 600
+   "count": 602
   },
   "Top Class Actions": {
    "ok": true,
-   "count": 67
+   "count": 66
   }
  },
  "items": [
@@ -860,6 +860,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-11-04"
+  },
+  {
+   "id": "oca:serta-simmons-call-recording-cipa-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Serta $942,500 Call Recording Settlement \u2014 Pro Rata Cash, Up to $5,000",
+   "url": "https://openclassactions.com/settlements/privacy/serta-simmons-call-recording-cipa-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-01-07",
+   "deadline_text": "January 7, 2027",
+   "opt_out": false,
+   "proof": "notice_id",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 5000.0,
+   "payout_text": "Pro Rata Cash, Up to $5,000",
+   "proof_text": "ID/code from notice required \u00b7 Unique ID and PIN from the notice to file online \u00b7 Guitron v. Serta, L.A. Super. Ct. No. 24STCV27855 \u00b7 California phone numbers, calls Sept. 11, 2023 \u2013 July 9, 2025 \u00b7 pro rata share of $942,500, capped at $5,000 \u00b7 final fairness hearing April 22, 2027",
+   "region": "",
+   "category": "privacy",
+   "summary": "",
+   "also": [],
+   "first_seen": "2027-01-01"
   },
   {
    "id": "tca:2-75m-sentry-insurance-underinsured-motorist-class-action-settlement",
@@ -2951,6 +2972,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-11-02"
+  },
+  {
+   "id": "tca:2-5m-genesys-data-privacy-class-action-settlement",
+   "source": "Top Class Actions",
+   "title": "$2.5M Genesys data privacy class action settlement",
+   "url": "https://topclassactions.com/lawsuit-settlements/2-5m-genesys-data-privacy-class-action-settlement/",
+   "claim_url": "https://abprivacysettlement.pnclassaction.com",
+   "deadline": "2027-01-29",
+   "deadline_text": "01/29/2027",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 390.0,
+   "payout_text": "An estimated $390",
+   "proof_text": "Proof of purchase: N/A",
+   "region": "",
+   "category": "",
+   "summary": "Genesys Cloud Services Inc. has agreed to a $2.5 million class action settlement to resolve claims its software captured or logged aspects of National Domestic Violence Hotline communications without appropriate consent. The Genesys Cloud Services settlement benefits individuals who were residents of and present in California when they communicated with the National Domestic Violence Hotline through any channel from ",
+   "also": [],
+   "first_seen": "2027-01-01"
   },
   {
    "id": "tca:359-9m-realpage-antitrust-class-action-settlement",
@@ -5061,6 +5103,27 @@
    "first_seen": "2026-11-28"
   },
   {
+   "id": "oca:berry-bros-general-contractors-data-breach-settlement",
+   "source": "OpenClassActions",
+   "title": "Berry Bros. Data Breach Settlement \u2014 Est. $50 or Up to $3,000",
+   "url": "https://openclassactions.com/settlements/data-breaches/berry-bros-general-contractors-data-breach-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-02-23",
+   "deadline_text": "February 23, 2027",
+   "opt_out": false,
+   "proof": "notice_id",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 3000.0,
+   "payout_text": "Est. $50 or Up to $3,000",
+   "proof_text": "ID/code from notice required \u00b7 Login ID and PIN from the notice to file online \u00b7 Castillo v. Berry Bros. General Contractors, Inc., W.D. La. No. 6:24-cv-01723-JDC \u00b7 estimated $50 or up to $3,000 documented, plus two years of credit monitoring \u00b7 final approval hearing March 4, 2027",
+   "region": "",
+   "category": "data breaches",
+   "summary": "",
+   "also": [],
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "oca:grubhub-chicago-restaurant-settlement",
    "source": "OpenClassActions",
    "title": "Grubhub $17.5M Chicago Settlement \u2014 Former Restaurants Claim a Share of $3M",
@@ -5395,6 +5458,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-12-15"
+  },
+  {
+   "id": "oca:community-health-northwest-florida-data-breach-settlement",
+   "source": "OpenClassActions",
+   "title": "Community Health Northwest Florida Data Breach Settlement \u2014 Up to $2,500",
+   "url": "https://openclassactions.com/settlements/data-breaches/community-health-northwest-florida-data-breach-settlement.php",
+   "claim_url": null,
+   "deadline": "2027-03-08",
+   "deadline_text": "March 8, 2027",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 2500.0,
+   "payout_text": "Up to $2,500",
+   "proof_text": "Proof required \u00b7 Up to $2,500 for documented losses plus two years of medical data monitoring \u00b7 Unique ID and PIN from the notice to file online \u00b7 December 2024 data incident",
+   "region": "",
+   "category": "data breaches",
+   "summary": "",
+   "also": [],
+   "first_seen": "2027-01-01"
   },
   {
    "id": "oca:kronick-moskovitz-tiedemann-girard-data-breach-settlement",
@@ -7701,6 +7785,27 @@
    "first_seen": "2000-01-01"
   },
   {
+   "id": "oca:amazon-essentials-kids-garden-clogs-recall",
+   "source": "OpenClassActions",
+   "title": "Amazon Essentials Kids\u2019 Clogs Recall \u2014 Full Refund",
+   "url": "https://openclassactions.com/recalls/amazon-essentials-kids-garden-clogs-recall.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "No fixed deadline stated",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Full Refund",
+   "proof_text": "Confirm disposal of the strap and rivets on Amazon \u00b7 About 5,633 pairs sold on Amazon April\u2013October 2026, model AEUC32089F25",
+   "region": "",
+   "category": "recall",
+   "summary": "",
+   "also": [],
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "oca:amazon-prime-dc-delivery-exclusion-settlement",
    "source": "OpenClassActions",
    "title": "Amazon Prime D.C. Delivery Settlement \u2014 Refunds for ZIP Codes 20019, 20020",
@@ -8140,6 +8245,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-11-06"
+  },
+  {
+   "id": "oca:chaozi0-undertale-flower-plush-toy-recall",
+   "source": "OpenClassActions",
+   "title": "CHAOZI0 Flower Plush Toy Recall \u2014 Full Refund",
+   "url": "https://openclassactions.com/recalls/chaozi0-undertale-flower-plush-toy-recall.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "No fixed deadline stated",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Full Refund",
+   "proof_text": "Photo of the destroyed toy required \u00b7 About 522 flower plush toys sold on Amazon July\u2013September 2026",
+   "region": "",
+   "category": "recall",
+   "summary": "",
+   "also": [],
+   "first_seen": "2027-01-01"
   },
   {
    "id": "oca:che-us-magnetic-robot-toys-recall",
@@ -9239,6 +9365,27 @@
    "first_seen": "2000-01-01"
   },
   {
+   "id": "oca:jimonda-childrens-pajama-recall",
+   "source": "OpenClassActions",
+   "title": "Jimonda Children\u2019s Pajama Recall \u2014 Full Refund",
+   "url": "https://openclassactions.com/recalls/jimonda-childrens-pajama-recall.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "No fixed deadline stated",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Full Refund",
+   "proof_text": "Photo of the pajamas cut in half required \u00b7 About 2,195 children\u2019s pajama sets sold on Amazon May\u2013November 2026",
+   "region": "",
+   "category": "recall",
+   "summary": "",
+   "also": [],
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "oca:hultafors-johnson-clc-tools-button-battery-recall",
    "source": "OpenClassActions",
    "title": "Johnson Level & CLC Tools Recall \u2014 Refund",
@@ -10100,6 +10247,27 @@
    "first_seen": "2026-12-18"
   },
   {
+   "id": "oca:panta-adult-portable-bed-rail-recall",
+   "source": "OpenClassActions",
+   "title": "Panta Adult Bed Rail Recall \u2014 Full Refund",
+   "url": "https://openclassactions.com/recalls/panta-adult-portable-bed-rail-recall.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "No fixed deadline stated",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Full Refund",
+   "proof_text": "Photo of the cut and marked bed rail required \u00b7 About 3,500 single-bar bed rails sold on Amazon July 2025\u2013June 2026",
+   "region": "",
+   "category": "recall",
+   "summary": "",
+   "also": [],
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "oca:de-leon-ruano-peachtree-hospitality-california-wage-paga-class-action-settlement",
    "source": "OpenClassActions",
    "title": "Peachtree Hospitality $1.9M California Wage & PAGA Settlement \u2014 Automatic Payment",
@@ -10730,6 +10898,27 @@
    "first_seen": "2026-11-19"
   },
   {
+   "id": "oca:siebenschlafer-adult-portable-bed-rail-recall",
+   "source": "OpenClassActions",
+   "title": "Siebenschl\u00e4fer Bed Rail Recall \u2014 Free Replacement",
+   "url": "https://openclassactions.com/recalls/siebenschlafer-adult-portable-bed-rail-recall.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "No fixed deadline stated",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Free Replacement",
+   "proof_text": "Photos of the disabled bed rail required \u00b7 About 3,000 model HC033 bed rails sold on Amazon April\u2013October 2026 \u00b7 free replacement",
+   "region": "",
+   "category": "recall",
+   "summary": "",
+   "also": [],
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "oca:mccarroll-silver-tree-home-health-california-wage-paga-class-action-settlement",
    "source": "OpenClassActions",
    "title": "Silver Tree Home Health $300K California Wage & PAGA Settlement",
@@ -11111,6 +11300,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-11-06"
+  },
+  {
+   "id": "oca:vevor-kids-wiggle-car-lead-recall",
+   "source": "OpenClassActions",
+   "title": "Vevor Kids Wiggle Car Recall \u2014 Full Refund",
+   "url": "https://openclassactions.com/recalls/vevor-kids-wiggle-car-lead-recall.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "No fixed deadline stated",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Full Refund",
+   "proof_text": "Photo of the destroyed toy required \u00b7 About 2,900 model HD-6003S ride-on toys sold on Vevor.com and Amazon December 2024\u2013June 2026",
+   "region": "",
+   "category": "recall",
+   "summary": "",
+   "also": [],
+   "first_seen": "2027-01-01"
   },
   {
    "id": "oca:weber-grill-brush-recall",
