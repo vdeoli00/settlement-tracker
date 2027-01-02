@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T20:01:09+00:00",
+ "updated": "2027-01-02T06:44:15+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 602
+   "count": 603
   },
   "Top Class Actions": {
    "ok": true,
@@ -11,27 +11,6 @@
   }
  },
  "items": [
-  {
-   "id": "oca:tci-alabama-eeoc-sex-discrimination-settlement",
-   "source": "OpenClassActions",
-   "title": "TCI of Alabama $2.6M EEOC Sex Discrimination Settlement",
-   "url": "https://openclassactions.com/settlements/employment-law/tci-alabama-eeoc-sex-discrimination-settlement.php",
-   "claim_url": null,
-   "deadline": "2027-01-01",
-   "deadline_text": "January 1, 2027",
-   "opt_out": false,
-   "proof": "notice_id",
-   "no_proof_option": false,
-   "no_proof_amount": null,
-   "payout_max": null,
-   "payout_text": "",
-   "proof_text": "ID/code from notice required \u00b7 Women who sought laborer jobs at TCI\u2019s Pell City, Alabama plant through staffing agencies",
-   "region": "",
-   "category": "employment law",
-   "summary": "",
-   "also": [],
-   "first_seen": "2026-11-12"
-  },
   {
    "id": "oca:avondale-apartments-denver-habitability-elevator-class-action-settlement",
    "source": "OpenClassActions",
@@ -8352,6 +8331,27 @@
    "first_seen": "2000-01-01"
   },
   {
+   "id": "oca:california-institution-abuse-lawsuit",
+   "source": "OpenClassActions",
+   "title": "California Institutional Abuse Lawsuits \u2014 One Filing Window Closed, One Runs Through 2027",
+   "url": "https://openclassactions.com/investigations/california-institution-abuse-lawsuit.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "One Filing Window Closed, One Runs Through 2027",
+   "proof_text": "AB 250 window open through December 31, 2027 \u00b7 AB 2777 window closed December 31, 2026",
+   "region": "",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2027-01-02"
+  },
+  {
    "id": "oca:fee-cambridge-management-california-wage-class-action-settlement",
    "source": "OpenClassActions",
    "title": "Cambridge Management $250K California Wage Settlement",
@@ -9281,6 +9281,27 @@
    "first_seen": "2000-01-01"
   },
   {
+   "id": "oca:illinois-institution-abuse-lawsuit",
+   "source": "OpenClassActions",
+   "title": "Illinois Institutional Abuse Lawsuits \u2014 Filing Rules and Youth Center Cases",
+   "url": "https://openclassactions.com/investigations/illinois-institution-abuse-lawsuit.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "No filing deadline for childhood sexual abuse claims that had not already expired (735 ILCS 5/13-202.2)",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Filing Rules and Youth Center Cases",
+   "proof_text": "IL institutions",
+   "region": "",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2027-01-02"
+  },
+  {
    "id": "oca:arellano-intelligent-scm-california-wage-paga-class-action-settlement",
    "source": "OpenClassActions",
    "title": "Intelligent SCM $186K California Wage & PAGA Settlement \u2014 Automatic Payment",
@@ -9806,6 +9827,27 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "oca:medical-scope-infection-lawsuit",
+   "source": "OpenClassActions",
+   "title": "Medical Scope Infection Lawsuits \u2014 FDA Actions and Key Cases",
+   "url": "https://openclassactions.com/investigations/medical-scope-infection-lawsuit.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "FDA Actions and Key Cases",
+   "proof_text": "Individual lawsuits over reusable scopes \u00b7 FDA warning letter to Olympus in October 2026 \u00b7 no MDL, no claim form",
+   "region": "",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2027-01-02"
+  },
+  {
    "id": "oca:melissa-doug-fire-truck-activity-board-recall",
    "source": "OpenClassActions",
    "title": "Melissa & Doug Fire Truck Recall \u2014 Replacement, $29.95 Refund or $40 Credit",
@@ -10289,6 +10331,27 @@
    "first_seen": "2026-12-21"
   },
   {
+   "id": "oca:pearhead-christmas-teething-toys-recall",
+   "source": "OpenClassActions",
+   "title": "Pearhead Christmas Teething Toys Recall \u2014 Full Refund",
+   "url": "https://openclassactions.com/recalls/pearhead-christmas-teething-toys-recall.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "No fixed deadline stated",
+   "opt_out": false,
+   "proof": "docs",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "Full Refund",
+   "proof_text": "Photo of the destroyed toy required \u00b7 About 61,150 reindeer (model 51318) and Santa (model 51314) plush teethers sold at Target and Amazon September\u2013December 2026",
+   "region": "",
+   "category": "recall",
+   "summary": "",
+   "also": [],
+   "first_seen": "2027-01-02"
+  },
+  {
    "id": "oca:pennymac-north-carolina-payment-fee-class-action-settlement",
    "source": "OpenClassActions",
    "title": "PennyMac Payment Fee Settlement Reached in North Carolina",
@@ -10501,18 +10564,18 @@
   {
    "id": "oca:roblox-child-predator-lawsuit",
    "source": "OpenClassActions",
-   "title": "Roblox Video Game Child Predator Lawsuits \u2014 Was Your Child Targeted",
+   "title": "Roblox Child Safety Lawsuits \u2014 MDL 3166 Status",
    "url": "https://openclassactions.com/investigations/roblox-child-predator-lawsuit.php",
    "claim_url": null,
    "deadline": null,
-   "deadline_text": "Pending",
+   "deadline_text": "",
    "opt_out": false,
    "proof": "unknown",
    "no_proof_option": false,
    "no_proof_amount": null,
    "payout_max": null,
-   "payout_text": "Was Your Child Targeted",
-   "proof_text": "",
+   "payout_text": "MDL 3166 Status",
+   "proof_text": "203 federal cases pending \u00b7 no trial held \u00b7 arbitration hearing January 13, 2027",
    "region": "",
    "category": "",
    "summary": "",
