@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-02T06:44:15+00:00",
+ "updated": "2027-01-02T18:33:30+00:00",
  "sources": {
   "OpenClassActions": {
    "ok": true,
-   "count": 603
+   "count": 606
   },
   "Top Class Actions": {
    "ok": true,
@@ -9029,6 +9029,27 @@
    "first_seen": "2000-01-01"
   },
   {
+   "id": "oca:gasco-great-value-ethyl-alcohol-methanol-recall",
+   "source": "OpenClassActions",
+   "title": "Gasc\u00f3 and Great Value Alcohol Recall: Methanol Risk",
+   "url": "https://openclassactions.com/recalls/gasco-great-value-ethyl-alcohol-methanol-recall.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "No fixed deadline stated",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "No refund mentioned in the notice; contact Gasc\u00f3 to arrange a return \u00b7 Gasc\u00f3 gallons lots 250717A2, 250717Z1, 251007C1 and Great Value 32 oz spray lots 250724Z2, 250730Z3 sold in Puerto Rico",
+   "region": "",
+   "category": "recall",
+   "summary": "",
+   "also": [],
+   "first_seen": "2027-01-02"
+  },
+  {
    "id": "oca:gourmia-air-fryer-oven-gtf7530-recall",
    "source": "OpenClassActions",
    "title": "Gourmia Air Fryer Oven Recall \u2014 175,951 Ovens, Free Repair Kit",
@@ -9363,6 +9384,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2000-01-01"
+  },
+  {
+   "id": "oca:jacobs-farm-del-cabo-data-breach-class-action-settlement",
+   "source": "OpenClassActions",
+   "title": "Jacobs Farm/Del Cabo Data Breach Settlement \u2014 About $13.40, Automatic Payment",
+   "url": "https://openclassactions.com/settlements/data-breaches/jacobs-farm-del-cabo-data-breach-class-action-settlement.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "No claim form required",
+   "opt_out": false,
+   "proof": "automatic",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": 13.4,
+   "payout_text": "About $13.40, Automatic Payment",
+   "proof_text": "Automatic payment \u00b7 Vargas v. Jacobs Farm/Del Cabo, Inc., Los Angeles County Superior Court No. 24STCV14624 \u00b7 $44,831 fund \u00b7 opt-out and objection date January 4, 2027 \u00b7 final approval hearing March 17, 2027",
+   "region": "",
+   "category": "data breaches",
+   "summary": "",
+   "also": [],
+   "first_seen": "2027-01-02"
   },
   {
    "id": "tca:jeep-steering-wheel-front-suspension-recall-class-action-settlement",
@@ -10394,6 +10436,27 @@
    "first_seen": "2026-12-21"
   },
   {
+   "id": "oca:point-reyes-brie-quinta-cheese-listeria-recall",
+   "source": "OpenClassActions",
+   "title": "Point Reyes Cheese Recall: Brie, Truffle Brie and Quinta",
+   "url": "https://openclassactions.com/recalls/point-reyes-brie-quinta-cheese-listeria-recall.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "No fixed deadline stated",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Return to the store for a refund or discard \u00b7 Brie batches B04826\u2013B06626, Truffle Brie T06726\u2013T08426, Quinta Q05126\u2013Q08926 \u00b7 FDA outbreak investigation: two illnesses, two hospitalizations as of December 30, 2026",
+   "region": "",
+   "category": "recall",
+   "summary": "",
+   "also": [],
+   "first_seen": "2027-01-02"
+  },
+  {
    "id": "oca:polygroup-above-ground-pools-class-action-settlement",
    "source": "OpenClassActions",
    "title": "Polygroup $4M Pool Settlement: Claims Not Open Yet",
@@ -10896,6 +10959,27 @@
    "summary": "",
    "also": [],
    "first_seen": "2026-12-27"
+  },
+  {
+   "id": "oca:class-action-settlements-deadlines-new-lawsuits-week-of-january-3-2027",
+   "source": "OpenClassActions",
+   "title": "Settlement Deadlines and New Class Actions: Week of Jan. 3, 2027",
+   "url": "https://openclassactions.com/news/class-action-settlements-deadlines-new-lawsuits-week-of-january-3-2027.php",
+   "claim_url": null,
+   "deadline": null,
+   "deadline_text": "",
+   "opt_out": false,
+   "proof": "unknown",
+   "no_proof_option": false,
+   "no_proof_amount": null,
+   "payout_max": null,
+   "payout_text": "",
+   "proof_text": "Weekly roundup \u00b7 45 settlement deadlines Jan. 3\u20139, 2027 (21 on Monday, Jan. 4), 15 new settlements open for claims, 6 automatic, 40 new lawsuits",
+   "region": "",
+   "category": "",
+   "summary": "",
+   "also": [],
+   "first_seen": "2027-01-02"
   },
   {
    "id": "oca:shanda-games-buyout-securities-class-action-settlement",
